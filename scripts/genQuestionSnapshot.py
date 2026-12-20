@@ -61,7 +61,7 @@ def main(filename: str, net: bool, output: str, frontend_assets_path: str):
 
     if net:
         response = requests.get(
-            "https://raw.githubusercontent.com/setsal/GPE-Helper/master/frontend/public/exams.json"
+            "https://raw.githubusercontent.com/setsal/GPE-Helper/master/web/public/exams.json"
         )
         data = response.json()
     else:

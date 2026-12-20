@@ -30,11 +30,11 @@ jobs:
       # - name: Install dependencies
       #   run: |
       #     python -m pip install --upgrade pip setuptools wheel
-      #     pip install -r pybin/requirements.txt
+      #     pip install -r scripts/requirements.txt
 
-      # # Runs update.sh
-      # - name: Execute update.sh
-      #   run: sh ./update.sh
+      # # Runs scripts/update.sh
+      # - name: Execute scripts/update.sh
+      #   run: sh ./scripts/update.sh
 
       # # Commit & Push files
       # - name: Commit & Push files

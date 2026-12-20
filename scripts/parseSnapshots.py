@@ -1,7 +1,7 @@
 """Parse raw DOMjudge snapshot HTML JSON files into a clean structured JSON schema.
 
-Reads:  frontend/public/question_snapshots/contents/<pid>.json
-Writes: frontend/public/question_snapshots/parsed/<pid>.json
+Reads:  web/public/question_snapshots/contents/<pid>.json
+Writes: web/public/question_snapshots/parsed/<pid>.json
 
 Uses only Python standard library so no third-party dependencies are required.
 """
@@ -15,8 +15,8 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent.parent
-INPUT_DIR = ROOT / "frontend" / "public" / "question_snapshots" / "contents"
-OUTPUT_DIR = ROOT / "frontend" / "public" / "question_snapshots" / "parsed"
+INPUT_DIR = ROOT / "web" / "public" / "question_snapshots" / "contents"
+OUTPUT_DIR = ROOT / "web" / "public" / "question_snapshots" / "parsed"
 
 H2_LINK_RE = re.compile(
     r'<h2[^>]*>\s*<a[^>]*href="([^"]*)"[^>]*>(.*?)</a>\s*</h2>',

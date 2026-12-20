@@ -1,31 +1,15 @@
-import { useEffect } from 'react';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import { Footer } from '@/components/layout/Footer';
 import { Navbar } from '@/components/layout/Navbar';
 import { useGpeData } from '@/hooks/useGpeData';
 import { useTheme } from '@/hooks/useTheme';
 import { I18nProvider } from '@/i18n/I18nProvider';
-import { initAnalytics, trackPageView } from '@/lib/analytics';
 import { AboutPage } from '@/pages/AboutPage';
 import { ContributePage } from '@/pages/ContributePage';
 import { ExamsPage } from '@/pages/ExamsPage';
 import { HomePage } from '@/pages/HomePage';
 import { NotFoundPage } from '@/pages/NotFoundPage';
 import { ProblemsPage } from '@/pages/ProblemsPage';
-
-function RouteTracker() {
-  const location = useLocation();
-
-  useEffect(() => {
-    initAnalytics();
-  }, []);
-
-  useEffect(() => {
-    trackPageView(`${location.pathname}${location.search}`);
-  }, [location.pathname, location.search]);
-
-  return null;
-}
 
 export default function App() {
   const { theme, toggleTheme } = useTheme();
@@ -34,7 +18,6 @@ export default function App() {
   return (
     <I18nProvider>
       <BrowserRouter>
-        <RouteTracker />
         <div className="flex min-h-screen flex-col bg-background text-foreground">
           <a
             href="#main-content"

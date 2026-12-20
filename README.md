@@ -22,15 +22,12 @@
 
 ## Demo
 
-![GPE Helper 新版介面操作示範](./frontend/public/demo-v2.webp)
-
-> 透過 `cd web && npm run demo:record` 以 Playwright 自動化錄製並輸出為 WebP。
+![GPE Helper 介面操作示範](./web/public/demo-v2.webp)
 
 ## Project Structure
 
-- `web/` — **新版前端主專案**（Vite + React + TypeScript + Tailwind CSS + Cloudflare Workers Static Assets）
-- `pybin/` — Python 資料爬蟲與快照解析腳本（包含 `parseSnapshots.py`）
-- `frontend/` — **舊版前端（Deprecated，目前暫時保留）**，其中 `frontend/public/` 目前仍作為靜態資料（`exams.json`、`problems.json`、`question_snapshots/`）的共用來源
+- `web/` — 前端主專案（Vite + React + TypeScript + Tailwind CSS）
+- `scripts/` — Python 資料爬蟲、更新與快照解析腳本（包含 `parseSnapshots.py`）
 - `design-system/` — UI/UX 設計系統規範（`MASTER.md`）
 
 ## Development (`web/`)
@@ -52,12 +49,8 @@ npm run build
 若需要重新解析題目快照（將 `contents/*.json` 轉為結構化 `parsed/*.json`）：
 
 ```bash
-python pybin/parseSnapshots.py
+python scripts/parseSnapshots.py
 ```
-
-### Deployment (Cloudflare Workers)
-
-新版前端透過 `web/wrangler.jsonc` 部署至 Cloudflare Workers Static Assets（`not_found_handling: "single-page-application"`）。若需啟用 Google Analytics 4，請在建置環境變數設定 `VITE_GA_MEASUREMENT_ID`。
 
 ## Contributing
 

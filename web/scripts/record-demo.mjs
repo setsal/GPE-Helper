@@ -7,8 +7,7 @@ import { chromium } from 'playwright';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const WEB_DIR = path.resolve(__dirname, '..');
-const REPO_ROOT = path.resolve(WEB_DIR, '..');
-const OUTPUT_WEBP = path.join(REPO_ROOT, 'frontend', 'public', 'demo-v2.webp');
+const OUTPUT_WEBP = path.join(WEB_DIR, 'public', 'demo-v2.webp');
 const PREVIEW_PORT = 4173;
 const PREVIEW_URL = `http://127.0.0.1:${PREVIEW_PORT}`;
 

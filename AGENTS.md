@@ -4,9 +4,8 @@ Project guidance for developers and AI coding agents working in **GPE-Helper**.
 
 ## Repository Overview
 
-- `web/` — **Primary frontend** (Vite 8, React 19, TypeScript, Tailwind CSS v4, React Router v7). Deployed as a pure static SPA to **Cloudflare Workers Static Assets** (`web/wrangler.jsonc`).
-- `frontend/` — **Legacy frontend (Deprecated — keep intact for now)**. Do not modify or delete `frontend/src/` unless explicitly requested. Note that `web/vite.config.ts` currently sets `publicDir` to `../frontend/public` so `web/` shares `exams.json`, `problems.json`, and `question_snapshots/` without duplicating files.
-- `pybin/` — Python utilities for scraping and parsing GPE data. `pybin/parseSnapshots.py` uses Python stdlib only and converts `frontend/public/question_snapshots/contents/*.json` into structured `frontend/public/question_snapshots/parsed/*.json`.
+- `web/` — **Primary frontend** (Vite 8, React 19, TypeScript, Tailwind CSS v4, React Router v7). Deployed as a pure static SPA to **Cloudflare Workers Static Assets** (`web/wrangler.jsonc`). Static datasets (`exams.json`, `problems.json`) and `question_snapshots/` live in `web/public/`.
+- `scripts/` — Python utilities for scraping and parsing GPE data. `scripts/parseSnapshots.py` uses Python stdlib only and converts `web/public/question_snapshots/contents/*.json` into structured `web/public/question_snapshots/parsed/*.json`.
 - `design-system/gpe-helper/MASTER.md` — Visual tokens, typography (`Fira Sans` / `Fira Code`), and UX guidelines.
 
 ## Common Commands
@@ -24,7 +23,7 @@ npm run build    # Run tsc -b && vite build (outputs to web/dist/)
 Snapshot parser (from repo root, stdlib only):
 
 ```bash
-python pybin/parseSnapshots.py
+python scripts/parseSnapshots.py
 ```
 
 ## Architecture & Key Conventions
@@ -42,5 +41,3 @@ python pybin/parseSnapshots.py
    - `en.ts` implements `TranslationSchema` so `tsc -b` catches missing translation keys at compile time.
 4. **Cloudflare Workers Deployment**
    - `web/wrangler.jsonc` configures `assets.directory = "./dist"` and `not_found_handling = "single-page-application"`.
-   - `web/vite.config.ts` removes `dist/_redirects` during `closeBundle` because the legacy Netlify `_redirects` file in `../frontend/public` causes Cloudflare deployment error `100324`.
-   - GA4 tracking (`web/src/lib/analytics.ts`) reads `VITE_GA_MEASUREMENT_ID` at build time.

@@ -121,7 +121,7 @@ export const en: TranslationSchema = {
     originalScreenshotCaption: 'A quick throwback: screen recording of the original UI (2020–2021)',
     revampTitle: 'A Fresh Coat of Paint',
     revampP1:
-      'Quite a few years have passed since the first release. Since the original site had started to show its age, I took the chance to give it a full refresh—and with a little help from AI, added a few new touches to make the whole experience feel more complete.',
+      'Quite a few years have passed since the first release. Since the original site had started to show its age (Those were the golden days of writing code by hand...), I took the chance to give it a full refresh—and with a little help from AI, added a few new touches to make the whole experience feel more complete.',
     revampP2:
       'Even after the revamp, the lightweight client-only design, historical problem stats, and your saved favorites remain intact. Since I graduated years ago (even NCTU has become NYCU!) and no longer have campus access to gather new problems, I also added a Contribute page so current students can help keep this project alive via PRs.',
     ctaProblems: 'Browse Problems',

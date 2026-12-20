@@ -25,7 +25,7 @@ genTemplate 是選用
 - 產生所有考試內容之 json 檔案
 
   ```
-  ➜ python pybin/crawler.py --help
+  ➜ python scripts/crawler.py --help
   Usage: crawler.py [OPTIONS]
 
   Options:
@@ -44,7 +44,7 @@ genTemplate 是選用
 - 產生排序好唯一之所有題目 json 檔案 ( 需要所有考試的檔案 )
 
   ```
-  ➜ python pybin/genProblems.py --help
+  ➜ python scripts/genProblems.py --help
   Usage: genProblems.py [OPTIONS]
 
   Options:
@@ -61,7 +61,7 @@ genTemplate 是選用
 - 由於 GPE 官網沒有分類相關細則, 所以從 zero judge 抓分類, 注意, 他會修改原本的 exams.json & problems.json
 
   ```
-  ➜ python pybin/genCategory.py --help
+  ➜ python scripts/genCategory.py --help
   Usage: genCategory.py [OPTIONS]
 
   Options:
@@ -75,7 +75,7 @@ genTemplate 是選用
 - 快速產生檔案模板 - for 自我練習不用一直建立檔案..
 
   ```
-  ➜ python pybin/genTemplate.py --help
+  ➜ python scripts/genTemplate.py --help
   Usage: genTemplate.py [OPTIONS]
 
   Options:

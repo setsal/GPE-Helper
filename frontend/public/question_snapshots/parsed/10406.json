@@ -1,0 +1,34 @@
+{
+  "pid": "10406",
+  "title": "10406:Vito's family",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10406&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Background",
+      "html": "<p>The world-known gangster Vito Deadstone is moving to New York. He has a very big family there, all of them living in Lamafia Avenue. Since he will visit all his relatives very often, he is trying to find a house close to them.</p>"
+    },
+    {
+      "heading": "Description",
+      "html": "<p>Vito wants to minimize the total distance to all of them and has blackmailed you to write a program that solves his problem.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input consists of several test cases. The first line contains the number of test cases.</p>\n<p>For each test case you will be given the integer number of relatives <em>r</em> ( <!-- MATH: $0 < r < 500$ -->0 &lt; <em>r</em> &lt; 500) and the street numbers (also integers) <!-- MATH: $s_1, s_2, \\ldots, s_i, \\ldots, s_r$ --><img src=\"/question_snapshots/assets/9473be938f843ec754854dbbefa56648.gif\" border=\"0\" alt=\"$s_1, s_2, \\ldots, s_i, \\ldots, s_r$\" width=\"150\" height=\"30\" align=\"middle\" /> where they live ( <!-- MATH: $0 < s_i < 30000$ -->0 &lt; <em>s</em><sub><em>i</em></sub> &lt; 30000 ). Note that several relatives could live in the same street number.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case your program must write the minimal sum of distances from the optimal Vito's house to each one of his relatives. The distance between two street numbers <em>s</em><sub><em>i</em></sub> and <em>s</em><sub><em>j</em></sub> is <em>d</em><sub><em>ij</em></sub>= |<em>s</em><sub><em>i</em></sub>-<em>s</em><sub><em>j</em></sub>|.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2\n2 2 4 \n3 2 4 6",
+      "output": "2\n4"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

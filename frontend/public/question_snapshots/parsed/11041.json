@@ -1,0 +1,30 @@
+{
+  "pid": "11041",
+  "title": "11041:Children's Game",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=11041&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<div class=\"Section1\"><span>There are lots of number games for children. These games are pretty easy to play but not so easy to make. We will discuss about an interesting game here. Each player will be given </span><strong>N</strong><span> positive integer. (S)He can make a big integer by appending those integers after one another. Such as if there are 4 integers as 123, 124, 56, 90 then the following integers can be made &#8211; 1231245690, 1241235690, 5612312490, 9012312456, 9056124123 etc. In fact 24 such integers can be made. But one thing is sure that 9056124123 is the largest possible integer which can be made.</span><br />\n<p>You may think that it&#8217;s very easy to find out the answer but will it be easy for a child who has just got the idea of number?</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span>Each input starts with a positive integer&#160;</span><strong>N</strong><span>&#160;(&#8804; 50). In next lines there are&#160;</span><strong>N</strong><span>&#160;positive integers. Input is terminated by&#160;</span><strong>N</strong><span>&#160;= 0, which should not be processed.</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span>For each input set, you have to print the largest possible integer which can be made by appending all the&#160;</span><strong>N</strong><span>&#160;integers.</span></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "4\n123 124 56 90\n5\n123 124 56 90 9\n5\n9 9 9 9 9\n0",
+      "output": "9056124123\n99056124123\n99999"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/109/10905.html",
+    "keyword": "ad hoc,sorting"
+  }
+}

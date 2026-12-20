@@ -1,0 +1,30 @@
+{
+  "pid": "10468",
+  "title": "10468:Maximum Product",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10468&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Given a sequence of integers <strong>S = {S<sub>1</sub>, S<sub>2</sub>, ..., S<sub>n</sub>}</strong>, you should determine what is the value of the maximum positive product involving consecutive terms of <strong>S</strong>. If you cannot find a positive sequence, you should consider <strong>0</strong> as the value of the maximum product.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>Each test case starts with <strong>1 &#8804; N &#8804; 18</strong>, the number of elements in a sequence. Each element <strong>S<sub>i</sub></strong> is an integer such that <strong>-10 &#8804; S<sub>i</sub> &#8804; 10</strong>. Next line will have <strong>N</strong> integers, representing the value of each element in the sequence. There is a blank line after each test case. The input is terminated by end of file (EOF).</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case you must print the message: <strong>Case #M: The maximum product is P.</strong>, where <strong>M</strong> is the number of the test case, starting from <strong>1</strong>, and <strong>P</strong> is the value of the maximum product. After each test case you must print a blank line.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3\n2 4 -3\n\n5\n2 5 -1 2 -1",
+      "output": "Case #1: The maximum product is 8.\n\nCase #2: The maximum product is 20."
+    }
+  ],
+  "metadata": {
+    "source": "Sérgio Queiroz de Medeiros",
+    "keyword": ""
+  }
+}

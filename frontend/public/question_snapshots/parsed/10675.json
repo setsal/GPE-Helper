@@ -1,0 +1,17 @@
+{
+  "pid": "10675",
+  "title": "10675:Urn-ball Probabilities!",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10675&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<div class=\"Section1\">\n<p class=\"MsoNormal\" align=\"center\">Assume that you have two urns before you. Initially, one urn has one ball and the other urn has two balls and exactly one ball in each urn is red. At this initial stage you are asked to pick up two balls, one from each urn. Then one white ball is added in each urn and you are again asked to pick up one ball from each urn then again one white ball is added in each urn. This process continues for a certain time. Remember that you place the picked ball back to the urn after each pick up. You will have to determine the probability that in any of your pickups both of the picked balls were red and also the probability that all of your picked balls were red after certain steps.</p>\n<p class=\"MsoBodyText\"><span>&#160;</span></p>\n<p class=\"MsoNormal\"><strong><span>Input</span></strong></p>\n<p class=\"MsoNormal\">The input file contains several lines of inputs. Each line of the input file contains an unsigned integer N (N &lt; 1000000) indicating how many times you will pick up. Of course after each pick up an increment in balls occurs as described previously.</p>\n\n<p class=\"MsoNormal\"><strong><span>Output</span></strong></p>\n<p class=\"MsoBodyText2\">For each line of input print a single line of output containing a floating point number and an integer. The floating-point number indicates the probability that you have picked up two red balls in at least one of your pick-ups and the second integer denotes how many consecutive zeros are there after decimal point in the probability value that all of your pick ups has both balls as red.</p>\n<p class=\"MsoNormal\"><strong>&#160;</strong></p>\n<p class=\"MsoNormal\"><strong><span>Sample Input:</span></strong></p>\n<p class=\"MsoNormal\"><span> 1<br /> 2<br /> 20<br /> </span></p>\n<p class=\"MsoNormal\"><span>&#160;</span></p>\n<p class=\"MsoNormal\"><strong><span>Sample Output:</span></strong></p>\n<p class=\"MsoNormal\"><span> 0.500000 0<br /> 0.583333 1<br /> 0.688850 38 </span></p>\n<div class=\"MsoNormal\" align=\"center\"><hr align=\"center\" size=\"2\" width=\"100%\" /></div>\n<p class=\"MsoNormal\"><strong><span>Shahriar Manzoor<br /> <br /> </span></strong></p>\n<p class=\"MsoNormal\"><strong><span>&#160;</span></strong></p>\n<p class=\"MsoBodyText\" align=\"center\">&#8220;The contest judges do not check whether your algorithm is correct or not,</p>\n<p class=\"MsoBodyText\" align=\"center\">they just want certain output for their given input. But still it is the fastest</p>\n<p class=\"MsoBodyText\" align=\"center\">and best way of judging whether your algorithm is correct.&#8221;</p>"
+    }
+  ],
+  "samples": [],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/101/10169.html",
+    "keyword": "DP"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "pid": "2015-07",
+  "title": "2015-07:Minimum Path Sum",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=2015-07&cid=5",
+  "timeLimit": "2 sec",
+  "sections": [
+    {
+      "heading": "Background",
+      "html": "<p>Source of the problem: LeetCode</p>"
+    },
+    {
+      "heading": "Description",
+      "html": "<p>Given a <em>r</em>-by-<em>c</em>&#160;grid filled with non-negative numbers, find a path from top left to bottom right which&#160;<em>minimizes</em>&#160;the sum of all numbers along its path.</p>\n<p><strong>Note:</strong>&#160;You can only move either down or right at any point in time.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The first number, <em>n</em>, &#160;indicates the number of test cases, followed by the <em>n</em> test cases. Each test case begins with a line of two numbers, <em>r</em> and <em>c</em>, which indicate the number of rows and the number of columns for the test case; then the <em>r-</em>by-<em>c</em> array (grid) of numbers are listed.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case, find a path from top left to bottom right which minimizes the sum of all numbers along its path, and please print the minimum sum in a single line.</p>"
+    },
+    {
+      "heading": "Hint",
+      "html": "<p>This problem is not difficult at all, don't give up, give it a try!</p>\n<!--\n<p>Create an array of the same size, and fill out the array square by square, from top to bottom, from left to right. The value to be filled in each square is the minimum path sum starting from the top-left square and ending at this particular square. Given a square, you only need to check out the value on the top and the value on the left so as to calculate the value to be filled in this square.</p>\n<p>For example, if the original grid (array) is:</p>\n<pre>1 3 1<br />1 5 1<br />4 2 1</pre>\n<p>Then you should create an array and fill it out like:</p>\n<pre>1 4 5<br />2 7 6<br />6 8 7</pre>\n<p>Finally the number in the bottom-right square is the answer!</p>\n-->"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2\n3 3\n1 3 1\n1 5 1\n4 2 1\n4 4\n1 1 1 2\n2 1 1 2\n2 1 1 1\n2 1 1 1",
+      "output": "7\n7"
+    }
+  ],
+  "metadata": {
+    "source": "LeetCode",
+    "keyword": ""
+  }
+}

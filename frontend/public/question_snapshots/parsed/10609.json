@@ -1,0 +1,30 @@
+{
+  "pid": "10609",
+  "title": "10609:Square root",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10609&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><span class=\"Apple\">You are to determinate X by given Y, from expression<span class=\"Apple\">&#160;<img src=\"/question_snapshots/assets/a0cb2d0d21fcbecac79bc3477cfff06e.gif\" alt=\"\" /></span></span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span class=\"Apple\">\n<p>The first line is the number of test cases, followed by a blank line.</p>\n<p>Each test case of the input contains a positive integer Y (1&lt;=Y&lt;=10<sup>1000</sup>), with no blanks or leading zeroes in it.<br />It is guaranteed, that for given Y, X will be always an integer.</p>\n</span></p>\n<p>Each test case will be separated by a single line.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span class=\"Apple\">\n<p>For each test case, your program should print X in the same format as Y was given in input.</p>\n</span></p>\n<p>Print a blank line between the outputs for two consecutive test cases.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "1\n\n7206604678144",
+      "output": "2684512"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/100/10023.html",
+    "keyword": "bignum"
+  }
+}

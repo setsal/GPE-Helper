@@ -1,0 +1,30 @@
+{
+  "pid": "10416",
+  "title": "10416:Last Digit",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10416&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Give you a integer number N (1&lt;=n&lt;=2*10<sup>100</sup>). Please compute</p>\n<p>&#160;&#160;&#160; &#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;<strong>S=1<sup>1</sup>+2<sup>2</sup>+3<sup>3</sup>+&#8230;+N<sup>N</sup></strong></p>\n<p><sup>&#160;</sup>&#160;Give the last digit of S to me.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>Input file consists of several Ns, each N a line. It is ended with N=0.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>&#160; For each N give a line containing only one digit, which is the last digit of S.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "1\n2\n3\n0",
+      "output": "1\n5\n2"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/101/10162.html",
+    "keyword": ""
+  }
+}

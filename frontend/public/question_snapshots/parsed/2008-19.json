@@ -1,0 +1,30 @@
+{
+  "pid": "2008-19",
+  "title": "2008-19:Set partition",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=2008-19&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Given a set <img src=\"/question_snapshots/assets/t?A=\\{a_1,a_2,...,a_n\\}\" alt=\"tex:A=\\{a_1,a_2,...,a_n\\}\" width=\"137\" height=\"17\" />&#160;of positive integers, count the number of <img src=\"/question_snapshots/assets/t?A' \\subset A\" alt=\"tex:A' \\in A\" width=\"51\" height=\"15\" /> such that</p>\n<p>&#160;&#160;&#160;&#160;&#160;&#160; <img src=\"/question_snapshots/assets/t?\\sum_{a_i \\in A'}a_i = \\sum_{a_i \\in A - A'}a_i\" alt=\"tex:\\sum_{a_i \\in A'}a_i = \\sum_{a_i \\in A - A'}a_i\" width=\"148\" height=\"37\" /></p>\n<p>where 0 &lt; <img src=\"/question_snapshots/assets/t?n\" alt=\"tex:n\" width=\"10\" height=\"7\" /> &#8804;&#160; 30 and 0 &lt; <img src=\"/question_snapshots/assets/t?a_i\" alt=\"tex:a_i\" width=\"14\" height=\"9\" /> &#8804;10<sup>12</sup>. &#160;Please generate all such <img src=\"/question_snapshots/assets/t?A'\" alt=\"tex:A'\" width=\"16\" height=\"14\" />.&#160;</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input consists of multiple datasets, followed by a line which contains only a single &#8216;.&#8217; (period). Each dataset is an array of unsigned integers. The array is enclosed by {} and any two adjacent unsigned integers of the array&#160;are separated with a space.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each input dataset, print &#8220;No such subset&#8221; if the input set contains no subsets which meet the criterion. If the input set can be divided into desired subsets, print the number of such subsets first and then print each of those subsets. Print the subsets sorted with number of elements and values of smallest elements in ascending order (subset with fewer elements printed first, and if number of elements are equal, compare the subsequent successor elements). Each subset is enclosed by {} and printed in one line and any two adjacent positive integers in the subset are separated with a space, with elements in increasing order. Each case is separated with a blank line. Follow the format of the sample output.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "{1 2 3 4 5 6 7}\n{1 3 5 7 12}\n.",
+      "output": "8 subsets.\n{1 6 7}\n{2 5 7}\n{3 4 7}\n{3 5 6}\n{1 2 4 7}\n{1 2 5 6}\n{1 3 4 6}\n{2 3 4 5}\n\nNo such subset"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

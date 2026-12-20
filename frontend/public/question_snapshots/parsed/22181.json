@@ -1,0 +1,30 @@
+{
+  "pid": "22181",
+  "title": "22181:Dollars",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=22181&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><span class=\"Apple\">New Zealand currency consists of $100, $50, $20, $10, and $5 notes and $2, $1, 50c, 20c, 10c and 5c coins. Write a program that will determine, for any given amount, in how many ways that amount may be made up. Changing the order of listing does not increase the count. Thus 20c may be made up in 4 ways: <img src=\"/question_snapshots/assets/t?1%20\\times%2020c\" alt=\"\" width=\"52\" height=\"13\" />, <img src=\"/question_snapshots/assets/t?2  \\times 10c\" alt=\"\" width=\"53\" height=\"13\" />, <img src=\"/question_snapshots/assets/t?10c+2  \\times 5c\" alt=\"\" width=\"88\" height=\"14\" />, and 4 <img src=\"/question_snapshots/assets/t?\\times\" alt=\"\" width=\"9\" height=\"8\" /> 5c.</span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span class=\"Apple\">Input will consist of a series of real numbers no greater than $300.00 each on a separate line. Each amount will be valid, that is will be a multiple of 5c. The file will be terminated by a line containing zero (0.00).</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span class=\"Apple\">Output will consist of a line for each of the amounts in the input, each line consisting of the amount of money (with two decimal places and right justified in a field of width 6), followed by the number of ways in which that amount may be made up, right justified in a field of width 17.</span></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "0.20\n2.00\n0.00",
+      "output": "  0.20                4\n  2.00              293"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/1/147.html",
+    "keyword": ""
+  }
+}

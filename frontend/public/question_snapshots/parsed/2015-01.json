@@ -1,0 +1,34 @@
+{
+  "pid": "2015-01",
+  "title": "2015-01:Missing Numbers",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=2015-01&cid=5",
+  "timeLimit": "1 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>You are given multiple unsorted&#160;lists of numbers: the 1st list has N numbers, the 2nd list has (N&#8211;1) numbers, the 3rd list has (N&#8211;2) number, and the i-th list has (N&#8211;i+1) numbers. One and only one number in the i-th list is missing in the (i+1)-th list. Your task is to find the missing numbers from list to list.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span>The first line contains two numbers, M and N (M &lt; N and M*N &#8804;&#160;5,000,000), where M is the number of lists and N is the number of integers in the 1st list. The following M lines are simply the M unsorted&#160;lists of integers, each list on a separate line and all integers smaller than 65,536.</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span>Print the missing numbers from list to list; in other words, print the number which is in the 1st list but not in the 2nd list, then the number which is in the 2nd list but not in the 3rd list, and so on so forth, each number on a separate line. Totally there will be (M&#8211;1) numbers printed.</span></p>"
+    },
+    {
+      "heading": "Hint",
+      "html": "<ul>\n<li>M and N can be huge - use \"scanf\" (instead of \"cin\") for reading input efficiently!</li>\n</ul>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3 5\n13766 1891 5370 24317 30676\n13766 5370 30676 24317\n24317 5370 13766",
+      "output": "1891\n30676"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

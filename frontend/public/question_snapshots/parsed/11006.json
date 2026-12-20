@@ -1,0 +1,34 @@
+{
+  "pid": "11006",
+  "title": "11006:Rank the Languages",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=11006&cid=5",
+  "timeLimit": "2 sec",
+  "sections": [
+    {
+      "heading": "Background",
+      "html": "<p><span>You might have noticed that English and Spanish are spoken in many areas all over the world. Now it would be nice to rank all languages according to the number of states where they are spoken.</span></p>"
+    },
+    {
+      "heading": "Description",
+      "html": "<div class=\"Section1\">\n<p align=\"center\">You're given a map which shows the states and the languages where they are spoken. Look at the following map:</p>\n<pre>ttuuttdd</pre>\n<pre>ttuuttdd</pre>\n<pre>uuttuudd</pre>\n<pre>uuttuudd</pre>\n<p>The map is read like this: Every letter stands for a language and states are defined as connected areas with the same letter. Two letters are \"connected\" if one is at left, at right, above or below the other one. So in the above map, there are three states where the language \"<code>t</code>\" is spoken, three where \"<code>u</code>\" is spoken and one state where people speak \"<code>d</code>\".</p>\n<p>Your job is to determine the number of states for each language and print the results in a certain order.</p>\n</div>\n<!-- ================================================================== -->"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span>The first line contains the number of test cases N. Each test case consists of a line with two numbers H and W, which are the height and the width of the map. Then follow H lines with a string of W letters. Those letters will only be lowercase letters from \"</span><code><span>a</span></code><span>\" to \"</span><code><span>z</span></code><span>\". (1 &#8804; H &#8804; 20 and 1 &#8804; W &#8804;20)</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span>For each test case print \"</span><code><span>World&#160;#n</span></code><span>\", where n is the serial number of the test case. After that print a line for each language that appears in the test case, which contains the language, a colon, a space and the number of states, where that language is spoken. These lines have to be ordered decreasingly by the number of states. If two languages are spoken in the same number of states, they have to appear alphabetically, which means language \"</span><code><span>i</span></code><span>\" comes before language \"</span><code><span>q</span></code><span>\", for example.</span></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2\n4 8\nttuuttdd\nttuuttdd\nuuttuudd\nuuttuudd\n9 9\nbbbbbbbbb\naaaaaaaab\nbbbbbbbab\nbaaaaacab\nbacccccab\nbacbbbcab\nbacccccab\nbaaaaaaab\nbbbbbbbbb",
+      "output": "World #1\nt: 3\nu: 3\nd: 1\nWorld #2\nb: 2\na: 1\nc: 1"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/103/10336.html",
+    "keyword": "DFS,graph theory"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pid": "24461",
+  "title": "24461:Sum of Consecutive Prime Numbers",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=24461&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><span>Some positive integers can be represented by a sum of one or more consecutive prime numbers. How many such representations does a given positive integer have? For example, the integer 53 has two representations&#160;</span><span class=\"MATH\">5 + 7 + 11 + 13 + 17</span><span>&#160;</span>and&#160;<span class=\"MATH\">53</span>&#160;. The integer&#160;<span class=\"MATH\">41</span>&#160;has three representations&#160;<span class=\"MATH\">2 + 3 + 5 + 7 + 11 + 13</span>&#160;,&#160;<span class=\"MATH\">11 + 13 + 17</span>&#160;, and&#160;<span class=\"MATH\">41</span>&#160;. The integer 3 has only one representation, which is 3. The integer 20 has no such representations. Note that summands must be consecutive prime numbers, so neither&#160;<span class=\"MATH\">7 + 13</span>&#160;nor&#160;<span class=\"MATH\">3 + 5 + 5 + 7</span>&#160;is a valid representation for the integer 20. Your mission is to write a program that reports the number of representations for the given positive integer.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span>The input is a sequence of positive integers each in a separate line. The integers are between 2 and 10000, inclusive. The end of the input is indicated by a zero.</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span>The output should be composed of lines each corresponding to an input line except the last zero. An output line includes the number of representations for the input integer as the sum of one or more consecutive prime numbers. No other characters should be inserted in the output.</span></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2 \n3 \n17 \n41\n20 \n666 \n12 \n53 \n0",
+      "output": "1 \n1 \n2 \n3 \n0 \n0 \n1 \n2"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/12/1210.html",
+    "keyword": ""
+  }
+}

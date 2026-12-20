@@ -1,0 +1,30 @@
+{
+  "pid": "10615",
+  "title": "10615:Divisibility",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10615&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><span class=\"Apple\">\n<p>Consider an arbitrary sequence of integers. One can place + or - operators between integers in the sequence, thus deriving different arithmetical expressions that evaluate to different values. Let us, for example, take the sequence: 17, 5, -21, 15. There are eight possible expressions:</p>\n<table>\n<colgroup span=\"1\"><col span=\"1\" /><col align=\"center\" span=\"1\" /><col span=\"1\" /><col align=\"center\" span=\"1\" /><col span=\"1\" /><col align=\"center\" span=\"1\" /><col span=\"1\" /><col align=\"center\" span=\"1\" /><col span=\"1\" /></colgroup>\n<tbody>\n<tr>\n<td>17</td>\n<td>+</td>\n<td>5</td>\n<td>+</td>\n<td>-21</td>\n<td>+</td>\n<td>15</td>\n<td>=</td>\n<td>16</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+</td>\n<td>5</td>\n<td>+</td>\n<td>-21</td>\n<td>-</td>\n<td>15</td>\n<td>=</td>\n<td>-14</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+</td>\n<td>5</td>\n<td>-</td>\n<td>-21</td>\n<td>+</td>\n<td>15</td>\n<td>=</td>\n<td>58</td>\n</tr>\n<tr>\n<td>17</td>\n<td>+</td>\n<td>5</td>\n<td>-</td>\n<td>-21</td>\n<td>-</td>\n<td>15</td>\n<td>=</td>\n<td>28</td>\n</tr>\n<tr>\n<td>17</td>\n<td>-</td>\n<td>5</td>\n<td>+</td>\n<td>-21</td>\n<td>+</td>\n<td>15</td>\n<td>=</td>\n<td>6</td>\n</tr>\n<tr>\n<td>17</td>\n<td>-</td>\n<td>5</td>\n<td>+</td>\n<td>-21</td>\n<td>-</td>\n<td>15</td>\n<td>=</td>\n<td>-24</td>\n</tr>\n<tr>\n<td>17</td>\n<td>-</td>\n<td>5</td>\n<td>-</td>\n<td>-21</td>\n<td>+</td>\n<td>15</td>\n<td>=</td>\n<td>48</td>\n</tr>\n<tr>\n<td>17</td>\n<td>-</td>\n<td>5</td>\n<td>-</td>\n<td>-21</td>\n<td>-</td>\n<td>15</td>\n<td>=</td>\n<td>18</td>\n</tr>\n</tbody>\n</table>\n<p>We call the sequence of integers<span class=\"Apple\">&#160;</span><strong>divisible</strong><span class=\"Apple\">&#160;</span>by<span class=\"Apple\">&#160;</span><em>K</em><span class=\"Apple\">&#160;</span>if + or - operators can be placed between integers in the sequence in such way that resulting value is divisible by<span class=\"Apple\">&#160;</span><em>K</em>. In the above example, the sequence is divisible by 7 (17+5+-21-15=-14) but is not divisible by 5.</p>\n</span></p>\n\n<p>You are to write a program that will determine divisibility of sequence of integers.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span class=\"Apple\">The first line of the input file contains a integer M indicating the number of cases to be analyzed. Then M couples of lines follow.<span class=\"Apple\">&#160;</span><br />For each one of this couples, the first line contains two integers,<span class=\"Apple\">&#160;</span><em>N</em><span class=\"Apple\">&#160;</span>and<span class=\"Apple\">&#160;</span><em>K</em><span class=\"Apple\">&#160;</span>(1&#160;&lt;=&#160;<em>N</em>&#160;&lt;=&#160;10000, 2&#160;&lt;=&#160;<em>K</em>&#160;&lt;=&#160;100) separated by a space. The second line contains a sequence of<span class=\"Apple\">&#160;</span><em>N</em><span class=\"Apple\">&#160;</span>integers separated by spaces. Each integer is not greater than 10000 by it's absolute value.</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span class=\"Apple\">For each case in the input file, write to the output file the word \"Divisible\" if given sequence of integers is divisible by<span class=\"Apple\">&#160;</span><em>K</em><span class=\"Apple\">&#160;</span>or \"Not divisible\" if it's not.</span></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2\n4 7\n17 5 -21 15\n4 5\n17 5 -21 15",
+      "output": "Divisible\nNot divisible"
+    }
+  ],
+  "metadata": {
+    "source": "UVA",
+    "keyword": ""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pid": "22821",
+  "title": "22821:Oil Deposits",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=22821&cid=5",
+  "timeLimit": "5 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>The GeoSurvComp geologic survey company is responsible for detecting underground oil deposits. GeoSurvComp works with one large rectangular region of land at a time, and creates a grid that divides the land into numerous square plots. It then analyzes each plot separately, using sensing equipment to determine whether or not the plot contains oil.</p>\n<p>A plot containing oil is called a pocket. If two pockets are adjacent, then they are part of the same oil deposit. Oil deposits can be quite large and may contain numerous pockets. Your job is to determine how many different oil deposits are contained in a grid.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input file contains one or more grids. Each grid begins with a line containing <em>m</em> and <em>n</em>, the number of rows and columns in the grid, separated by a single space. If <em>m</em> = 0 it signals the end of the input; otherwise 1 &#8804; m &#8804; 100 and 1 &#8804; n &#8804; 100.Following this are <em>m</em> lines of <em>n</em> characters each (not counting the end-of-line characters). Each character corresponds to one plot, and is either `<tt>*</tt>', representing the absence of oil, or `<tt>@</tt>', representing an oil pocket.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each grid, output the number of distinct oil deposits. Two different pockets are part of the same oil deposit if they are adjacent horizontally, vertically, or diagonally. An oil deposit will not contain more than 100 pockets.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "1 1\n*\n3 5\n*@*@*\n**@**\n*@*@*\n1 8\n@@****@*\n5 5\n****@\n*@@*@\n*@**@\n@@@*@\n@@**@\n0 0",
+      "output": "0\n1\n2\n2"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/5/572.html",
+    "keyword": ""
+  }
+}

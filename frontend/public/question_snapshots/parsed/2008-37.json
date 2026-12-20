@@ -1,0 +1,34 @@
+{
+  "pid": "2008-37",
+  "title": "2008-37:Prefix expression evaluation",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=2008-37&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Evaluate a given prefix arithmetic expression that consists of postive integer constants and binary operators +, -, *, /, and %. The meanings of the operators are standard. In particular, / and % are integer division for quotient and remainder, respectively. In case the expression is an illegal prefix expression,&#160;report it as \"illegal\".</p>\n<p>You may assume that the expression contains only digits, spaces, and the five operators mentioned above.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input consists of multiple datasets, followed by a line which contains only a single &#8216;.&#8217; (period). Each dataset represents a test data. Each dataset contains a prefix expression. The size of each line of an expression will be at most 1024. Each symbol or number is separated by at least&#160;one space.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each case, the output should indicate the calculation result of the input prefix expression. If the input expression is illegal, the output is the string &#8220;illegal&#8221;.</p>"
+    },
+    {
+      "heading": "Hint",
+      "html": "<p>- * + 23 % 45 10 6 / 77 12</p>\n<p>is the prefix expression of the following statement</p>\n<p>{[23+(45%10)]*6}-(77/12)</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "- * + 23 % 45 10 6 / 77 12\n+ * 234 56\n.",
+      "output": "162\nillegal"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

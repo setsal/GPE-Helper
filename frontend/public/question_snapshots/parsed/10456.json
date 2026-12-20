@@ -1,0 +1,30 @@
+{
+  "pid": "10456",
+  "title": "10456:Largest Square",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10456&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Given a rectangular grid of characters you have to find out the length of a side of the largest square such that all the characters of the square are same and the center [intersecting point of the two diagonals] of the square is at location <strong>(r, c)</strong>. The height and width of the grid is <strong>M</strong> and <strong>N</strong> respectively. Upper left corner and lower right corner of the grid will be denoted by <strong>(0, 0)</strong> and <strong>(M-1, N-1)</strong> respectively. Consider the grid of characters given below. Given the location (1, 2) the length of a side of the largest square is 3.</p>\n<p><span class=\"GramE\"><span>abbbaaaaaa<br /></span></span><span class=\"GramE\"><span>abbbaaaaaa<br /></span></span><span class=\"GramE\"><span>abbbaaaaaa<br /></span></span><span class=\"GramE\"><span>aaaaaaaaaa<br /></span></span><span class=\"GramE\"><span>aaaaaaaaaa<br /></span></span><span class=\"GramE\"><span>aaccaaaaaa<br /></span></span><span class=\"GramE\"><span>aaccaaaaaa</span></span></p>\n<p><span class=\"GramE\"><span>&#160;</span></span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input starts with a line containing a single integer <strong>T (&lt; 21)</strong>. This is followed by <strong>T</strong> test cases. The first line of each of them will contain three integers <strong>M</strong>, <strong>N</strong> and <strong>Q (&lt; 21)</strong> separated by a space where <strong>M</strong>, <strong>N</strong> denotes the dimension of the grid. Next follows <strong>M</strong> lines each containing <strong>N</strong> characters. Finally, there will be <strong>Q</strong> lines each containing two <span class=\"GramE\">integers</span> <strong>r</strong> and <strong>c</strong>. The value of <strong>M</strong> and <strong>N</strong> will be at most <strong>100</strong>.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case in the input produce <strong>Q+1</strong> lines of output. In the first line print the value of <strong>M</strong>, <strong>N</strong> and <strong>Q</strong> in that order separated by single space. In the next <strong>Q</strong> lines, output the length of a side of the largest square in the corresponding grid for each <strong>(r, c)</strong> pair in the input.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "1\n7 10 4\nabbbaaaaaa\nabbbaaaaaa\nabbbaaaaaa\naaaaaaaaaa\naaaaaaaaaa\naaccaaaaaa\naaccaaaaaa\n1 2\n2 4\n4 6\n5 2",
+      "output": "7 10 4\n3\n1\n5\n1"
+    }
+  ],
+  "metadata": {
+    "source": "Tanveer Ahsan",
+    "keyword": ""
+  }
+}

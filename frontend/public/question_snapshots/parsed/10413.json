@@ -1,0 +1,30 @@
+{
+  "pid": "10413",
+  "title": "10413:An Easy Problem!",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10413&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Have you heard the fact &#8220;The base of every normal number system is 10&#8221; ? Of course, I am not talking about number systems like Stern Brockot Number System. This problem has nothing to do with this fact but may have some similarity. &#160;</p>\n\n<p>You will be given an N based integer number R and you are given the guaranty that R is divisible by (N-1). You will have to print the smallest possible value for N. The range for N is 2&lt;=N&lt;=62 and the digit symbols for 62 based number is (0..9 and A..Z and a..z). Similarly, the digit symbols for 61 based number system is (0..9 and A..Z and a..y) and so on. &#160;</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>Each line in the input file will contain an integer (as defined in mathematics) number of any integer base (2..62) and the integer number is with m digit symbols (1&#8804;m&#8804;100). You will have to determine what is the smallest possible base of that number for the given conditions. No invalid number will be given as input.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>If number with such condition is not possible output the line &#8220;such number is impossible!&#8221; For each line of input there will be only a single line of output. The output will always be in decimal number system.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3\n5\nA",
+      "output": "4\n6\n11"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/100/10093.html",
+    "keyword": "number theory"
+  }
+}

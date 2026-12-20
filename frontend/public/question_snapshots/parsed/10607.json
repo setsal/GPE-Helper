@@ -1,0 +1,30 @@
+{
+  "pid": "10607",
+  "title": "10607:Joseph's Cousin",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10607&cid=5",
+  "timeLimit": "60 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>The Joseph&#8217;s problem is notoriously known. For those who are not familiar with the problem, among n people numbered 1,2&#8230;n, standing in circle every mth is going to be executed and only the life of the last remaining person will be saved. Joseph was smart enough to choose the position of the last remaining person, thus saving his life to give the message about the incident. Although many good programmers have been saved since Joseph spread out this information, Joseph&#8217;s Cousin introduced a new variant of the malignant game. This insane character is known for its barbarian ideas and wishes to clean up the world from silly programmers. We had to infiltrate some the agents of the ACM in order to know the process in this new mortal game. In order to save yourself from this evil practice, you must develop a tool capable of predicting which person will be saved.</p>\n<p><strong>The Destructive Process</strong></p>\n<p>The persons are eliminated in a very peculiar order; m is a dynamical variable, which each time takes a different value corresponding to the prime numbers&#8217; succession (2,3,5,7&#8230;). So in order to kill the ith person, Joseph&#8217;s cousin counts up to the ith prime.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>It consists of separate lines containing n [1..3501], and finishes with a 0.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>The output will consist in separate lines containing the position of the person which life will be saved.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "6\n0",
+      "output": "4"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

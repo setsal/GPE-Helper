@@ -1,0 +1,30 @@
+{
+  "pid": "10505",
+  "title": "10505:  Center of Masses",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10505&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Find out the center of masses of a convex polygon.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>A series of convex polygons, defined as a number n (n &#8804; 100) stating the number of points of the polygon, followed by n different pairs of integers (in no particular order), denoting the x and y coordinates of each point. The input is finished by a fake ``polygon\" with m (m &lt; 3) points, which should not be processed.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each polygon, a single line with the coordinates x and y of the center of masses of that polygon, rounded to three decimal digits.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "4 \n0 1\n1 1\n0 0 \n1 0\n3 \n1 2 \n1 0 \n0 0\n7\n-4 -4\n-6 -3\n-4 -10\n-7 -12\n-9 -8\n-3 -6\n-8 -3\n1",
+      "output": "0.500 0.500\n0.667 0.667\n-6.102 -7.089"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

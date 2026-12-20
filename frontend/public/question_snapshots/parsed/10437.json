@@ -1,0 +1,30 @@
+{
+  "pid": "10437",
+  "title": "10437:Zeros and Ones",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10437&cid=5",
+  "timeLimit": "2 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><span>Given a string of <strong>0's</strong> and <strong>1's</strong> up to <strong>1000000</strong> characters long and indices <strong><span>i</span></strong> and <strong><span>j</span></strong>, you are to answer a question whether all characters between position <span class=\"GramE\"><strong><span>min(</span></strong></span><strong><span>i,j)</span></strong> and position <strong><span>max(i,j)</span></strong> (inclusive) are the same.</span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span>There are multiple cases on input. The first line of each case gives a string of <strong>0's</strong> and <strong>1's</strong>. The next line contains a positive integer <strong><span>n</span></strong> giving the number of queries for this case. The next <strong><span>n</span></strong> lines contain queries, one per line. Each query is given by two non-negative integers, <strong><span>i</span></strong> and <strong><span>j</span></strong>. For each query, you are to print </span><strong><span>Yes</span></strong><span> if all characters in the string between position <strong><span>min(i,j)</span></strong> and position <strong><span>max(i,j)</span></strong> are the same, and </span><strong><span>No</span></strong><span> otherwise.</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span>Each case on output should start with a heading as in the sample below. The input ends with an empty string that is a line containing only the new line character, this string should not be processed. The input may also with end of file. So keep check for both.</span></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "0000011111\n3\n0 5\n4 2\n5 9\n01010101010101010101010101111111111111111111111111111111111110000000000000000\n5\n4 4\n25 60\n1 3\n62 76\n24 62\n1\n1\n0 0",
+      "output": "Case 1:\nNo\nYes\nYes\nCase 2:\nYes\nYes\nNo\nYes\nNo\nCase 3:\nYes"
+    }
+  ],
+  "metadata": {
+    "source": "The Decider Contest, Source: University of Alberta Local Contest",
+    "keyword": ""
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pid": "10613",
+  "title": "10613:Tug of War",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10613&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><span class=\"Apple\">A tug of war is to be arranged at the local office picnic. For the tug of war, the picnickers must be divided into two teams. Each person must be on one team or the other; the number of people on the two teams must not differ by more than 1; the total weight of the people on each team should be as nearly equal as possible.</span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span class=\"Apple\">\n<p><strong>The input begins with a single positive integer on a line by itself indicating the number of the cases following, each of them as described below. This line is followed by a blank line, and there is also a blank line between two consecutive inputs.</strong></p>\n</span></p>\n<p>The first line of input contains<span class=\"Apple\">&#160;</span><em>n</em><span class=\"Apple\">&#160;</span>the number of people at the picnic.<span class=\"Apple\">&#160;</span><em>n</em><span class=\"Apple\">&#160;</span>lines follow. The first line gives the weight of person 1; the second the weight of person 2; and so on. Each weight is an integer between 1 and 450. There are at most 100 people at the picnic.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span class=\"Apple\">\n<p><strong>For each test case, the output must follow the description below. The outputs of two consecutive cases will be separated by a blank line.</strong></p>\n</span></p>\n<p>Your output will be a single line containing 2 numbers: the total weight of the people on one team, and the total weight of the people on the other team. If these numbers differ, give the lesser first.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "1\n\n3\n100\n90\n200",
+      "output": "190 200"
+    }
+  ],
+  "metadata": {
+    "source": "UVA",
+    "keyword": ""
+  }
+}

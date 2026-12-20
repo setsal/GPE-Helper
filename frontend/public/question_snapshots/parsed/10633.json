@@ -1,0 +1,30 @@
+{
+  "pid": "10633",
+  "title": "10633:Take the Land",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10633&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<div class=\"Section1\">\n<p class=\"MsoNormal\" align=\"center\">The poor man went to the King and said, &#8220;Lord, I cannot maintain my family. Please give me some wealth so that I can survive with my wife and children.&#8221; The King replied, &#8220;I shall grant you a piece of land so that you can cultivate and grow food for your family. In the southern part of the Kingdom there is a rectangular forest. Trees have been planted there at regular intervals. Some of the trees have been cut for use. You are allowed to take any rectangular piece of land that does not contain any tree. You need not go to the forest to select the piece of land. I have a map containing 1s at places where there is a tree and 0s at points where the tree has been cut.&#8221;</p>\n\n<p class=\"MsoNormal\" align=\"center\">Help the poor man to find out the largest piece of land. Area of the land is measured in units of number of trees that were there. Your program should take a matrix of 1s and 0s as input and output the area of the largest rectangular piece of land that contain no tree. Be careful about the efficiency of your program.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input file may contain multiple test cases. The first line of each test case contains two integers M and N (1 &#8804; M, N &#8804; 100) giving the number of rows and columns in the matrix that follows. Each of the next M lines contains N symbols (either &#8216;0&#8217; or &#8216;1&#8217;). Two consecutive symbols in a line will be separated by a single space. The input terminates with two zeros for M and N.&#160;</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case in the input print a line giving the area (in terms of the number of trees were there) of the largest rectangular piece of land containing no tree.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "6 7\n0 1 1 0 1 1 0\n0 0 0 0 0 1 0\n1 0 0 0 0 0 1\n0 1 0 0 0 0 1\n1 1 0 0 0 1 0\n1 1 0 1 1 0 0\n0 0",
+      "output": "12"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/100/10074.html",
+    "keyword": "DP"
+  }
+}

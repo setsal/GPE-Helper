@@ -1,0 +1,30 @@
+{
+  "pid": "10604",
+  "title": "10604:Packing polygons",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10604&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Given a polygon of n points (not necessarily convex), your goal is to say whether there is a circle of a given a radius R that contains the polygon or not.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input consists of several input cases. The first line of each input case is the number n (with n &lt; 100) of vertices in the polygon. Then you are given n lines each containing a couple of integers that define the coordinates of the vertices. The last line of the input case will be a real number indicating the radius R of the circle. The end of the input will be signaled by an input case with n = 0 vertices, that must not be processed. You may assume that no vertex will appear twice in any given input case.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>If the polygon can be packed in a circle of the given radius you have to print: The polygon can be packed in the circle. If the polygon cannot be packed you have to print: There is no way of packing that polygon.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3\n0 0\n1 0\n0 1\n1.0\n3\n0 0\n1 0\n0 1\n0.1\n0",
+      "output": "The polygon can be packed in the circle.\nThere is no way of packing that polygon."
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

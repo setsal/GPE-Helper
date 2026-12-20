@@ -1,0 +1,17 @@
+{
+  "pid": "11028",
+  "title": "11028:Digit Primes",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=11028&cid=5",
+  "timeLimit": "4 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<div class=\"Section1\">\n\n<p class=\"MsoNormal\" align=\"center\"><b><span>Problem C</span></b><span><br />\n</span><b><span>Digit Primes</span></b><span><br />\n<b>Input: </b><span>Standard Input</span></span></p>\n\n<p class=\"MsoNormal\" align=\"center\"><b><span>Output: </span></b><span>Standard Output </span></p>\n\n<p class=\"MsoNormal\" align=\"center\"><b><span>Time Limit: </span></b><span>4 Seconds</span></p>\n\n\n\n<p class=\"MsoBodyText3\"><span>A prime number is a positive\nnumber, which is divisible by exactly two different integers. A digit prime is a\nprime number whose sum of digits is also prime. For example the prime number <b>41</b>\nis a digit prime because <b>4+1=5</b> and <b>5</b> is a prime number. <b>17</b>\nis not a digit prime because <b>1+7 = 8</b>, and <b>8</b> is not a prime\nnumber. In this problem your job is to find out the number of digit primes\nwithin a certain range less than <b>1000000</b>.</span></p>\n\n<p class=\"MsoBodyText3\"><span>&#160;</span></p>\n\n<p class=\"MsoNormal\"><span class=\"StyleArial16pt\"><span>Input</span></span><span class=\"StyleArial16pt\"><span></span></span></p>\n\n<p class=\"MsoBodyText3\">First line of the input file contains a single integer <b>N\n(0&lt;N&lt;=500000) </b>that indicates the total number of inputs. Each of the\nnext <b>N</b> lines contains two integers <b>t1</b> and <b>t2</b> <b>(0&lt;t1&lt;=t2&lt;1000000).\n</b></p>\n\n\n\n<p class=\"MsoNormal\"><span class=\"StyleArial16pt\"><span>Output</span></span></p>\n\n<h1><span>For each line of input except the first\nline produce one line of output containing a single integer that indicates the\nnumber of digit primes between <b>t1</b> and <b>t2</b> (inclusive).</span></h1>\n\n\n\n<h1 align=\"left\"><b><span>Sample Input </span></b></h1>\n\n<table border=\"1\" cellspacing=\"0\" cellpadding=\"0\" bgcolor=\"#cccccc\">\n <tr>\n  <td width=\"308\" valign=\"top\">\n  <p class=\"MsoNormal\"><b><span>3</span></b></p>\n  <p class=\"MsoNormal\"><b><span>10 20</span></b></p>\n  <p class=\"MsoNormal\"><b><span>10 100</span></b></p>\n  <p class=\"MsoNormal\"><b><span>100 10000</span></b></p>\n  </td>\n  <td width=\"308\" valign=\"top\">\n  <p class=\"MsoNormal\"><b><span>1</span></b></p>\n  <p class=\"MsoNormal\"><b><span>10</span></b></p>\n  <p class=\"MsoNormal\"><b><span>576</span></b></p>\n  </td>\n </tr>\n</table>\n\n\n<div class=\"MsoNormal\" align=\"center\">\n\n<hr size=\"2\" width=\"100%\" align=\"center\" />\n\n</div>\n\n\n<p class=\"MsoNormal\"><b>Problemsetter:\nShahriar Manzoor, Member of Elite Problemsetters' Panel</b></p>\n\n<p class=\"MsoNormal\"><b>&#160;</b></p>\n\n<p class=\"MsoNormal\"><b>/*Note: You\nshould at least use scanf() and printf() to take input and produce output for\nthis problem. cin and cout is too slow for this problem to get it within time\nlimit.*/</b></p>"
+    }
+  ],
+  "samples": [],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/105/10533.html",
+    "keyword": "number theory,sieve"
+  }
+}

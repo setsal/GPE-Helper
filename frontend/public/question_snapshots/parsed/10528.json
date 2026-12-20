@@ -1,0 +1,30 @@
+{
+  "pid": "10528",
+  "title": "10528:Light, more light",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10528&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>There is man named \"mabu\" for switching on-off light in our University. He switches on-off the lights in a corridor. Every bulb has its own toggle switch. That is, if it is pressed then the bulb turns on. Another press will turn it off. To save power consumption (or may be he is mad or something else) he does a peculiar thing. If in a corridor there is `n' bulbs, he walks along the corridor back and forth `n' times and in i'th walk he toggles only the switches whose serial is divisable by i. He does not press any switch when coming back to his initial position. A i'th walk is defined as going down the corridor (while doing the peculiar thing) and coming back again.</p>\n<p>Now you have to determine what is the final condition of the last bulb. Is it on or off?</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input will be an integer indicating the n'th bulb in a corridor. Which is less then or equals 2^32-1. A zero indicates the end of input. You should not process this input.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>Output \"<tt>yes</tt>\" if the light is on otherwise \"<tt>no</tt>\" , in a single line.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3\n6241\n8191\n0",
+      "output": "no\nyes\nno"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/101/10110.html",
+    "keyword": "number theory"
+  }
+}

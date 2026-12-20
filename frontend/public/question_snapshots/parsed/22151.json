@@ -1,0 +1,34 @@
+{
+  "pid": "22151",
+  "title": "22151:Big Mod",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=22151&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Calculate</p>\n<p><img src=\"/question_snapshots/assets/f286c87782e9cf49b1de57e18d7f1f26.gif\" alt=\"displaymath25\" width=\"313\" height=\"17\" align=\"bottom\" /></p>\n<p><span class=\"Apple\">for large values of<span class=\"Apple\">&#160;</span><em>B</em>,<span class=\"Apple\">&#160;</span><em>P</em>, and<span class=\"Apple\">&#160;</span><em>M</em><span class=\"Apple\">&#160;</span>using an efficient algorithm. (That's right, this problem has a time dependency !!!.)</span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span class=\"Apple\">Three integer values (in the order<span class=\"Apple\">&#160;</span><em>B</em>,<span class=\"Apple\">&#160;</span><em>P</em>,<span class=\"Apple\">&#160;</span><em>M</em>) will be read one number per line.<span class=\"Apple\">&#160;</span><em>B</em><span class=\"Apple\">&#160;</span>and<span class=\"Apple\">&#160;</span><em>P </em>are integers in the range 0 to 2147483647 inclusive.<span class=\"Apple\">&#160;</span><em>M</em><span class=\"Apple\">&#160;</span>is an integer in the range 1 to 46340 inclusive.</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span class=\"Apple\">The result of the computation. A single integer.</span></p>"
+    },
+    {
+      "heading": "Hint",
+      "html": "<ul>\n<li><span>(A*B)%C = (A%C) * (B%C)</span></li>\n<li>(B<sup>P</sup>)%M = (B<sup>P/2</sup>%M) * (B<sup>P/2</sup>%M)&#160;</li>\n</ul>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3\n18132\n17\n\n17\n1765\n3\n\n2374859\n3029382\n36123",
+      "output": "13\n2\n13195"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/3/374.html",
+    "keyword": ""
+  }
+}

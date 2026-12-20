@@ -1,0 +1,30 @@
+{
+  "pid": "10502",
+  "title": "10502:Product of digits",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10502&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>For a given non-negative integer number <span class=\"MATH\"><em>N</em></span> , find the minimal natural <span class=\"MATH\"><em>Q</em></span> such that the product of all digits of <span class=\"MATH\"><em>Q</em></span> is equal <span class=\"MATH\"><em>N</em></span> .</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The first line of input contains one positive integer number, which is the number of data sets. Each subsequent line contains one data set which consists of one non-negative integer number <span class=\"MATH\"><em>N</em></span> &#65288;N&#8804;10<sup>9</sup>) .</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each data set, write one line containing the corresponding natural number <span class=\"MATH\"><em>Q</em></span> or `<tt>-1</tt>' if <span class=\"MATH\"><em>Q</em></span> does not exist.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3 \n1 \n10 \n123456789",
+      "output": "1 \n25 \n-1"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

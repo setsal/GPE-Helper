@@ -1,0 +1,30 @@
+{
+  "pid": "23661",
+  "title": "23661:Bit Mask",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=23661&cid=5",
+  "timeLimit": "1 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>In bit-wise expression, mask is a common term. You can get a certain bit-pattern using mask. For example, if you want to make first 4 bits of a 32-bit number zero, you can use 0xFFFFFFF0 as mask and perform a bit-wise AND operation. Here you have to find such a bit-mask.</p>\n<p>Consider you are given a 32-bit unsigned integer <strong>N</strong>. You have to find a mask <strong>M</strong> such that <strong>L &#8804; M &#8804; U </strong>and <strong>N OR M </strong>is maximum. For example, if <strong>N </strong>is 100 and <strong>L</strong> = 50, <strong>U</strong> = 60 then <strong>M</strong> will be 59 and <strong>N OR M </strong>will be 127 which is maximum<strong>. </strong>If several value of <strong>M</strong> satisfies the same criteria then you have to print the minimum value of <strong>M</strong>.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>Each input starts with 3 unsigned integers <strong>N</strong>, <strong>L</strong>, <span class=\"GramE\"><strong>U</strong></span> where <strong>L </strong><strong>&#8804;</strong><strong> </strong><strong>U</strong>. Input is terminated by EOF.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each input, print in a line the minimum value of <strong>M</strong>, which makes <strong>N OR M</strong>maximum.</p>\n<p>Look, a brute force solution may not end within the time limit.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "100 50 60\n100 50 50\n100 0 100\n1 0 100\n15 1 15",
+      "output": "59\n50\n27\n100\n1"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/107/10718.html",
+    "keyword": ""
+  }
+}

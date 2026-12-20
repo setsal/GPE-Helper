@@ -1,0 +1,30 @@
+{
+  "pid": "11179",
+  "title": "11179:Wavio Sequence",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=11179&cid=5",
+  "timeLimit": "2 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<div class=\"Section1\">\n<p class=\"MsoNormal\"><strong></strong><strong></strong>Wavio is a sequence of integers. It has some interesting properties.</p>\n<p class=\"MsoNormal\"><span>&#183;</span><span>&#160; </span>Wavio is of odd length i.e. <strong>L = 2*n + 1</strong>.</p>\n<p class=\"MsoNormal\"><span>&#183;</span><span>&#160; </span>The first <strong>(n+1)</strong> integers of Wavio sequence makes a strictly increasing sequence.</p>\n<p class=\"MsoNormal\"><span>&#183;</span><span>&#160; </span>The last <strong>(n+1)</strong> integers of Wavio sequence makes a strictly decreasing sequence.</p>\n<p class=\"MsoNormal\"><span>&#183;</span><span>&#160; </span>No two adjacent integers are same in a Wavio sequence.</p>\n<p class=\"MsoBodyText2\">For example <strong>1, 2, 3, 4, 5, 4, 3, 2, 0</strong> is an Wavio sequence of length <strong>9</strong>. But <strong>1, 2, 3, 4, 5, 4, 3, 2, 2</strong>is not a valid wavio sequence. In this problem, you will be given a sequence of integers. You have to find out the length of the longest Wavio sequence which is a subsequence of the given sequence. Consider, the given sequence as :</p>\n<p class=\"MsoNormal\" align=\"center\"><strong>1 2 3 2 1 2 3 4 3 2 1 5 4 1 2 3 2 2 1</strong>.</p>\n<p class=\"MsoNormal\"><br /> Here the longest Wavio sequence is : <strong>1 2 3 4 5 4 3 2 1</strong>. So, the output will be <strong>9</strong>.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input file contains less than <strong>75</strong> test cases. The description of each test case is given below: Input is terminated by end of file.</p>\n<p>&#160;Each set starts with a postive integer, <strong>N(1&#8804;N<strong>&#8804;</strong>10000)</strong>. In next few lines there will be <strong>N</strong> integers.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each set of input print the length of longest wavio sequence in a line.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "10\n1 2 3 4 5 4 3 2 1 10\n19\n1 2 3 2 1 2 3 4 3 2 1 5 4 1 2 3 2 2 1\n5\n1 2 3 4 5",
+      "output": "9\n9\n1"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/105/10534.html",
+    "keyword": "DP"
+  }
+}

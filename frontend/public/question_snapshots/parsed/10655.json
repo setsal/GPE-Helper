@@ -1,0 +1,30 @@
+{
+  "pid": "10655",
+  "title": "10655:Sumsets",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10655&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><img src=\"/question_snapshots/assets/d704813da35f1a5dc23845dca7b24bb4.gif\" alt=\"\" align=\"right\" /></p>\n<p>Given S, a set of integers, find the largest d such that a + b + c = d where a, b, c, and d are distinct elements of S.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>Several S, each consisting of a line containing an integer 1&#160;&#8804; n&#160;&#8804; 1000 indicating the number of elements in S, followed by the elements of S, one per line. Each element of S is a distinct integer between -536870912 and +536870911 inclusive. The last line of input contains 0.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each S, a single line containing d, or a single line containing \"no solution\".</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "5\n2 \n3 \n5 \n7 \n12\n5\n2 \n16 \n64 \n256 \n1024\n0",
+      "output": "12\nno solution"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/101/10125.html",
+    "keyword": "sorting,brute force,level1"
+  }
+}

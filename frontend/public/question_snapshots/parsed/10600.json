@@ -1,0 +1,30 @@
+{
+  "pid": "10600",
+  "title": "10600:Network Connections",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10600&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Bob, who is a network administrator, supervises a network of computers. He is keeping a log connections between the computers in the network. Each connection is bi-directional. Two computers are interconnected if they are directly connected or if they are interconnected with the same computer. Occasionally, Bob has to decide, quickly, whether two given computers are connected, directly or indirectly, according to the log information.</p>\n<p>Write a program which based on information input from a text file counts the number of successful and the number of unsuccessful answers to the questions of the kind :</p>\n<p>is <!-- MATH: $computer_i$ --> <em>computer</em><sub><em>i</em></sub> interconnected with <!-- MATH: $computer_j$ --> <em>computer</em><sub><em>j</em></sub>?</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The first line of the input contains the number of dataset, and it's followed by a blank line. Each dataset is defined as follows:</p>\n<ol>\n<li>The number of computers in the network (a strictly positive integer);</li>\n<li>A list of pairs of the form:\n<ul>\n<li><tt>(a) c</tt><span>&#160;</span><em>computer</em><sub><em>i</em></sub><span>&#160;</span><em>computer</em><sub><em>j</em></sub><span>, where&#160;</span><em>computer</em><sub><em>i</em></sub><span>&#160;and&#160;</span><em>computer</em><sub><em>j</em></sub><span>&#160;are integers from 1 to&#160;</span><img src=\"/question_snapshots/assets/cf437aa254de16af693a3d0a4eea1e7f.gif\" alt=\"$no\\_of\\_computers$\" width=\"136\" height=\"32\" align=\"MIDDLE\" border=\"0\" /><span>. A pair of this form shows that&#160;</span><em>computer</em><sub><em>i</em></sub><span>&#160;and&#160;</span><em>computer</em><sub><em>j</em></sub><span>&#160;</span><strong>get interconnected</strong><span>.</span></li>\n<li><tt><span>(b)&#160;</span>q</tt><span>&#160;</span><em>computer</em><sub><em>i</em></sub><span>&#160;</span><em>computer</em><sub><em>j</em></sub><span>, where&#160;</span><em>computer</em><sub><em>i</em></sub><span>&#160;and&#160;</span><em>computer</em><sub><em>j</em></sub><span>&#160;are integers from 1 to&#160;</span><img src=\"/question_snapshots/assets/cf437aa254de16af693a3d0a4eea1e7f.gif\" alt=\"$no\\_of\\_computers$\" width=\"136\" height=\"32\" align=\"MIDDLE\" border=\"0\" /><span>. A pair of this form stands for the question: is&#160;</span><em>computer</em><sub><em>i</em></sub><span>&#160;</span><strong>interconnected</strong><span>&#160;with&#160;</span><em>computer</em><sub><em>j</em></sub><span>?</span></li>\n</ul>\n</li>\n</ol>\n<p>There's a blank line between datasets.</p>\n<p>Each pair is on a separate line. Pairs can appear in any order, regardless of their type. The log is updated after each pair of type (a) and each pair of type (b) is processed according to the current network configuration.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For example, the input file illustrated in the sample below corresponds to a network of 10 computers and 7 pairs. There are&#160;<em>N</em>1 successfully answered questions and&#160;<em>N</em>2 unsuccessfully answered questions. The program prints these two numbers to the standard output on the same line, in the order: successful answers, unsuccessful answers, as shown in the sample output. Print a blank line between datasets.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "1\n\n10\nc 1 5\nc 2 7\nq 7 1\nc 3 9\nq 9 6\nc 2 5\nq 7 5",
+      "output": "1,2"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/7/793.html",
+    "keyword": ""
+  }
+}

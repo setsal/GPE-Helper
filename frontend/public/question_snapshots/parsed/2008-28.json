@@ -1,0 +1,30 @@
+{
+  "pid": "2008-28",
+  "title": "2008-28:Longest monotonically increasing subsequence",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=2008-28&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Please find the longest monotonically increasing subsequence (LMIS) of a sequence of <em>n</em> numbers (each number m, 1&#8804; m &#8804; 2<sup>32</sup>-1)and&#160;indicate its length of the sequence. For example, the sequence</p>\n<p>&#160;&#160;&#160; 2, 5, 3, 1, 6, 4</p>\n<p>has three LMISs of length 3, namely,</p>\n<p>&#160;&#160; (2, 5, 6),&#160; (2, 3, 6),&#160; (2, 3, 4).</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>First line in the input file indicates the number of input patterns. The first of &#160;the following two lines denotes the number of sequence elements n (1&#8804; n &#8804; 9)and next denotes the sequence representing the individual test pattern. Every two numbers are separated by a space.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>In each output, you must point out the number of LMIS in the test pattern, and then output the possible LMIS below. Every two numbers are separated by a space. Please follow the format of the sample output.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "4\n6\n2 5 3 1 6 4\n9\n2 6 1 9 7 3 5 4 8\n7\n1 2 3 4 5 6 7\n7\n7 6 5 4 3 2 1",
+      "output": "3\n2 5 6\n2 3 6\n2 3 4\n5\n2 6 7 8\n2 3 5 8\n2 3 4 8\n1 3 5 8\n1 3 4 8\n1\n1 2 3 4 5 6 7\n7\n7\n6\n5\n4\n3\n2\n1"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

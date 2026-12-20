@@ -1,0 +1,34 @@
+{
+  "pid": "23571",
+  "title": "23571:Smith Numbers",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=23571&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Background",
+      "html": "<p><span>While skimming his phone directory in 1982, Albert Wilansky, a mathematician of Lehigh University , noticed that the telephone number of his brother-in-law H.&#160;Smith had the following peculiar property: The sum of the digits of that number was equal to the sum of the digits of the prime factors of that number. Got it? Smith's telephone number was 493-7775. This number can be written as the product of its prime factors in the following way:&#160;</span></p>\n<div align=\"CENTER\"><img src=\"/question_snapshots/assets/f6d0c6a8a3832d68a30bd25cf6d14178.gif\" alt=\"\\begin{displaymath}4937775 = 3\\cdot 5\\cdot 5\\cdot 65837\\end{displaymath}\" width=\"191\" height=\"27\" /></div>\n<p>The sum of all digits of the telephone number is&#160;4+9+3+7+7+7+5=42, and the sum of the digits of its prime factors is equally&#160;3+5+5+6+5+8+3+7=42. Wilansky was so amazed by his discovery that he named this type of numbers after his brother-in-law: Smith numbers.</p>\n<p>As this observation is also true for every prime number, Wilansky decided later that a (simple and unsophisticated) prime number is not worth being a Smith number and he excluded them from the definition.</p>"
+    },
+    {
+      "heading": "Description",
+      "html": "<p><span>Wilansky published an article about Smith numbers in the&#160;</span><em>Two Year College Mathematics Journal</em><span>&#160;and was able to present a whole collection of different Smith numbers: For example, 9985 is a Smith number and so is 6036. However, Wilansky was not able to give a Smith number which was larger than the telephone number of his brother-in-law. It is your task to find Smith numbers which are larger than 4937775.</span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span>The input consists of several test cases, the number of which you are given in the first line of the input.</span></p>\n<p>Each test case consists of one line containing a single positive integer smaller than 10<sup>9</sup>.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span>For every input value&#160;</span><em>n</em><span>, you are to compute the smallest Smith number which is larger than&#160;</span><em>n</em><span>&#160;and print each number on a single line. You can assume that such a number exists.</span></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2\n4937774\n456456",
+      "output": "4937775\n456502"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/100/10042.html",
+    "keyword": ""
+  }
+}

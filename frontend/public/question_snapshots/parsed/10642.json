@@ -1,0 +1,34 @@
+{
+  "pid": "10642",
+  "title": "10642:Marbles",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10642&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<div class=\"Section1\">\n<p class=\"MsoNormal\" align=\"center\"><span>I have some (say, </span><em>n</em><span>) marbles (small glass balls) and I am going to buy some boxes to store them. The boxes are of two types:</span></p>\n<p class=\"MsoNormal\"><em>Type</em> 1: each box costs <em>c</em><sub>1</sub> Taka and can hold exactly <em>n</em><sub>1</sub> marbles</p>\n<p class=\"MsoNormal\"><em>Type</em> 2: each box costs <em>c</em><sub>2</sub> Taka and can hold exactly <em>n</em><sub>2</sub> marbles</p>\n<p class=\"MsoNormal\"><span>I want each of the used boxes to be filled to its capacity and also to minimize the total cost of buying them. Since I find it difficult for me to figure out how to distribute my marbles among the boxes, I seek your help. I want your program to be efficient also.</span><span>&#160;</span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input file may contain multiple test cases. Each test case begins with a line containing the integer n (1&#160;&#8804; n&#160;&#8804; 2,000,000,000). The second line contains <em>c</em><sub>1</sub> and <em>n</em><sub>1</sub>, and the third line contains <em>c</em><sub>2</sub> and <em>n</em><sub>2</sub>. Here, <em>c</em><sub>1</sub>, <em>c</em><sub>2</sub>, <em>n</em><sub>1</sub> and <em>n</em><sub>2 </sub>are all positive integers having values smaller than 2,000,000,000.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case in the input print a line containing the minimum cost solution (two nonnegative integers&#160;<em>m</em><sub>1</sub>&#160;and&#160;<em>m</em><sub>2</sub>, where&#160;<em>m<sub>i</sub></em>= number of&#160;<em>Type i</em>&#160;boxes required) if one exists, print \"failed\" otherwise.<span>&#160;</span></p>\n<p>If a solution exists, you may assume that it is unique.</p>"
+    },
+    {
+      "heading": "Hint",
+      "html": "<p>&#8220;The easiest way to count cows in a grazing field is to count how many hooves are there and then divide it by four!&#8221;</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "43\n1 3\n2 4\n40\n5 9\n5 12\n0",
+      "output": "13 1\nfailed"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/100/10090.html",
+    "keyword": "number theory"
+  }
+}

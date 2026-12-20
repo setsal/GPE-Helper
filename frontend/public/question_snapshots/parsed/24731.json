@@ -1,0 +1,30 @@
+{
+  "pid": "24731",
+  "title": "24731:Roads in the North",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=24731&cid=5",
+  "timeLimit": "2 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Building and maintaining roads among communities in the far North is an expensive business. With this in mind, the roads are built in such a way that there is only one route from a village to a village that does not pass through some other village twice.</p>\n<p>Given is an area in the far North comprising a number of villages and roads among them such that any village can be reached by road from any other village. Your job is to find the road distance between the two most remote villages in the area.</p>\n<p>The area has up to&#160;<strong>10,000</strong>&#160;villages connected by road segments. The villages are numbered from&#160;<strong>1</strong>.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span>The input contains several sets of input. Each set of input is a sequence of lines, each containing three positive integers: the number of a village, the number of a different village, and the length of the road segment connecting the villages in kilometers. All road segments are two-way. Two consecutive sets are separated by a blank line.</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span>For each set of input, you are to output a single line containing a single integer: the road distance between the two most remote villages in the area.</span></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "5 1 6\n1 4 5\n6 3 9\n2 6 8\n6 1 7",
+      "output": "22"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/103/10308.html",
+    "keyword": ""
+  }
+}

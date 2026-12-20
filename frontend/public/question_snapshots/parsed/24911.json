@@ -1,0 +1,30 @@
+{
+  "pid": "24911",
+  "title": "24911:Robot Instructions",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=24911&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>You have a robot standing on the origin of&#160;<span class=\"MATH\"><em>x</em></span>&#160;axis. The robot will be given some instructions. Your task is to predict its position after executing all the instructions.<span>&#160;</span></p>\n<ul>\n<li><tt>LEFT</tt>: move one unit left (decrease&#160;<span class=\"MATH\"><em>p</em></span>&#160;by 1, where&#160;<span class=\"MATH\"><em>p</em></span>&#160;is the position of the robot before moving)</li>\n<li><tt>RIGHT</tt>: move one unit right (increase&#160;<span class=\"MATH\"><em>p</em></span>&#160;by 1)</li>\n<li><tt>SAME AS&#160;<span class=\"MATH\"><em>i</em></span></tt>: perform the same action as in the&#160;<span class=\"MATH\"><em>i</em></span>-th instruction. It is guaranteed that&#160;<span class=\"MATH\"><em>i</em></span>&#160;is a positive integer not greater than the number of instructions before this.</li>\n</ul>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span>The first line contains the number of test cases&#160;</span><span class=\"MATH\"><em>T</em></span><span>&#160;(</span><span class=\"MATH\"><em>T</em>&#8804;100</span><span>). Each test case begins with an integer&#160;</span><span class=\"MATH\"><em>n</em></span><span>&#160;(</span><span>&#160;</span><span class=\"MATH\">1&#8804;<em>n</em>&#8804;100</span><span>), the number of instructions. Each of the following&#160;</span><span class=\"MATH\"><em>n</em></span><span>&#160;lines contains an instruction.</span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span>For each test case, print the final position of the robot. Note that after processing each test case, the robot should be reset to the origin.</span></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2\n3\nLEFT\nRIGHT\nSAME AS 2\n5\nLEFT\nSAME AS 1\nSAME AS 2\nSAME AS 1\nSAME AS 4",
+      "output": "1\n-5"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/125/12503.html",
+    "keyword": ""
+  }
+}

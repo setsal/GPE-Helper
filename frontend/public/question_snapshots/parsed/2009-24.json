@@ -1,0 +1,30 @@
+{
+  "pid": "2009-24",
+  "title": "2009-24:Unique lines",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=2009-24&cid=5",
+  "timeLimit": "11 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Given a set of points, every pair of points can determine a line. In principle, we can generate N(N-1)/2 lines when there are N points(N &lt; 100). However, it is possible that not all the lines are unique. For example, the three points (0,0), (1,1) and (2,2) give only one unique line. Given a set of points, the task here is to determine the number of unique lines.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The first line is the number of test cases. Each subsequent line is a test case and contains a series of numbers. The first number is the number of points. Each subsequent pair of numbers is the x and y coordinates of a point. You can assume that all the numbers are integers and all the points in a test case are distinct.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case, determine and print out the number of unique lines in a separate line.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2\n7 0 0 1 1 2 2 3 3 4 4 6 6 0 3\n5 0 0 1 1 1 -1 -1 1 -1 -1",
+      "output": "7\n6"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

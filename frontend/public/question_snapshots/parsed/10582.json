@@ -1,0 +1,22 @@
+{
+  "pid": "10582",
+  "title": "10582:Power Strings",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10582&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><img src=\"/question_snapshots/assets/bbfd4ec0c1a32697174d2557e940a51a.jpg\" alt=\"\" align=\"right\" /></p>\n<p>&#160;Given two strings <em>a</em> and <em>b</em> we define <em>a*b</em> to be their concatenation. For example, if <em>a = \"abc\"</em> and <em>b = \"def\"</em> then <em>a*b = \"abcdef\"</em>. If we think of concatenation as multiplication, exponentiation by a non-negative integer is defined in the normal way: <em>a^0 = \"\"</em> (the empty string) and <em>a^(n+1) = a*(a^n)</em>.</p>\n<p>Each test case is a line of input representing <em>s</em>, a string of printable characters. For each <em>s</em> you should print the largest <em>n</em> such that <em>s = a^n</em> for some string <em>a</em>. The length of <em>s</em> will be at least 1 and will not exceed 1 million characters. A line containing a period follows the last test case.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "abcd\naaaa\nababab\n.",
+      "output": "1\n4\n3"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/102/10298.html",
+    "keyword": "ad hoc"
+  }
+}

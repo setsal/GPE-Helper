@@ -1,0 +1,30 @@
+{
+  "pid": "22171",
+  "title": "22171:Dungeon Master",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=22171&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><span class=\"Apple\">\n<p>You are trapped in a 3D dungeon and need to find the quickest way out! The dungeon is composed of unit cubes which may or may not be filled with rock. It takes one minute to move one unit north, south, east, west, up or down. You cannot move diagonally and the maze is surrounded by solid rock on all sides.</p>\n</span></p>\n<p><span class=\"Apple\">Is an escape possible? If yes, how long will it take?</span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><span class=\"Apple\">The input file consists of a number of dungeons. Each dungeon description starts with a line containing three integers<span class=\"Apple\">&#160;</span><em>L</em>,<span class=\"Apple\">&#160;</span><em>R</em><span class=\"Apple\">&#160;</span>and<span class=\"Apple\">&#160;</span><em>C</em><span class=\"Apple\">&#160;</span>(all limited to 30 in size).\n<p><em>L</em><span class=\"Apple\">&#160;</span>is the number of levels making up the dungeon.</p>\n</span></p>\n<p><span class=\"Apple\"><em>R</em><span class=\"Apple\">&#160;</span>and<span class=\"Apple\">&#160;</span><em>C</em><span class=\"Apple\">&#160;</span>are the number of rows and columns making up the plan of each level.</span></p>\n<p><span class=\"Apple\"><span class=\"Apple\">Then there will follow<span class=\"Apple\">&#160;</span><em>L</em><span class=\"Apple\">&#160;</span>blocks of<span class=\"Apple\">&#160;</span><em>R</em><span class=\"Apple\">&#160;</span>lines each containing<span class=\"Apple\">&#160;</span><em>C</em><span class=\"Apple\">&#160;</span>characters. Each character describes one cell of the dungeon. A cell full of rock is indicated by a `<tt>#</tt>' and empty cells are represented by a `<tt>.</tt>'. Your starting position is indicated by `<tt>S</tt>' and the exit by the letter '<tt>E</tt>'. There's a single blank line after each level. Input is terminated by three zeroes for<span class=\"Apple\">&#160;</span><em>L</em>,<span class=\"Apple\">&#160;</span><em>R</em><span class=\"Apple\">&#160;</span>and<span class=\"Apple\">&#160;</span><em>C</em>.</span></span></p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><span class=\"Apple\">Each maze generates one line of output. If it is possible to reach the exit, print a line of the form </span></p>\n<p><span class=\"Apple\"><tt>Escaped in<span class=\"Apple\">&#160;</span></tt><em>x</em><tt><span class=\"Apple\">&#160;</span>minute(s).</tt></span></p>\n<p><span class=\"Apple\">where<span class=\"Apple\">&#160;</span><em>x</em><span class=\"Apple\">&#160;</span>is replaced by the shortest time it takes to escape.</span></p>\n<p><tt><span class=\"Apple\">If it is not possible to escape, print the line</span></tt></p>\n<p><tt><span class=\"Apple\"><span class=\"Apple\">Trapped!</span></span></tt></p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3 4 5\nS....\n.###.\n.##..\n###.#\n\n#####\n#####\n##.##\n##...\n\n#####\n#####\n#.###\n####E\n\n1 3 3\nS##\n#E#\n###\n\n0 0 0",
+      "output": "Escaped in 11 minute(s).\nTrapped!"
+    }
+  ],
+  "metadata": {
+    "source": "UVA 532",
+    "keyword": ""
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "pid": "23651",
+  "title": "23651:The jackpot",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=23651&cid=5",
+  "timeLimit": "1 sec",
+  "sections": [
+    {
+      "heading": "Background",
+      "html": "<p>As Manuel wants to get rich fast and without too much work, he decided to make a career in gambling. Initially, he plans to study the gains and losses of players, so that, he can identify patterns of consecutive wins and elaborate a win-win strategy. But Manuel, as smart as he thinks he is, does not know how to program computers. So he hired you to write programs that will assist him in elaborating his strategy.</p>"
+    },
+    {
+      "heading": "Description",
+      "html": "<p>Your first task is to write a program that identifies the maximum possible gain out of a sequence of bets. A bet is an amount of money and is either winning (and this is recorded as a positive value), or losing (and this is recorded as a negative value).</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input set consists of a positive number <strong>N &#8804; 10000</strong> , that gives the length of the sequence, followed by <strong>N</strong> integers. Each bet is an integer greater than <strong>0</strong> and less than <strong>1000</strong>.</p>\n<p>The input is terminated with <strong>N = 0</strong>.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each given input set, the output will echo a line with the corresponding solution. If the sequence shows no possibility to win money, then the output is the message \"Losing streak.\"</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "5\n12 -4 -10 4 9\n3\n-2 -1 -2\n0",
+      "output": "The maximum winning streak is 13.\nLosing streak."
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/106/10684.html",
+    "keyword": ""
+  }
+}

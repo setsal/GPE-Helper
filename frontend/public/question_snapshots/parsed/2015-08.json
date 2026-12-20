@@ -1,0 +1,38 @@
+{
+  "pid": "2015-08",
+  "title": "2015-08:Climbing Stairs",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=2015-08&cid=5",
+  "timeLimit": "1 sec",
+  "sections": [
+    {
+      "heading": "Background",
+      "html": "<p>Source of the problem: LeetCode</p>"
+    },
+    {
+      "heading": "Description",
+      "html": "<p>You are climbing a stair case. It takes&#160;<em>n</em>&#160;steps to reach to the top.</p>\n<p>Each time you can either climb 1 or 2 steps. In how many distinct ways can you climb to the top?</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>Each test case contains only one line, with only one positive integer <em>n</em> (<em>n</em>&#160;&#8804; 100), which indicates the number of steps to reach to the top.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case, print the number of distinct ways you can climb to the top.</p>"
+    },
+    {
+      "heading": "Hint",
+      "html": "<p>In theory, this problem can be solved by dynamic programming; but in practice, you definitely have known the rationale behind the problem since you were in the high school (while you didn't know about dynamic programming).</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "4",
+      "output": "5"
+    }
+  ],
+  "metadata": {
+    "source": "LeetCode",
+    "keyword": ""
+  }
+}

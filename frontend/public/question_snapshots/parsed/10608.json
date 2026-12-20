@@ -1,0 +1,30 @@
+{
+  "pid": "10608",
+  "title": "10608:Minimal coverage",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10608&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p><span class=\"Apple\">Given several segments of line (int the X axis) with coordinates [L<sub>i</sub>,R<sub>i</sub>]. You are to choose the minimal amount of them, such they would completely cover the segment [0,M].</span></p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The first line is the number of test cases, followed by a blank line.</p>\n<p>Each test case in the input should contains an integer M(1&#8804;M&#8804;5000), followed by pairs \"L<sub>i</sub> R<sub>i</sub>\"(|L<sub>i</sub>|, |R<sub>i</sub>|&#8804;50000, i&#8804;100000), each on a separate line. Each test case of input is terminated by pair \"0 0\".</p>\n<p>Each test case will be separated by a single line.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case, in the first line of output your programm should print the minimal number of line segments which can cover segment [0,M]. In the following lines, the coordinates of segments, sorted by their left end (L<sub>i</sub>), should be printed in the same format as in the input. Pair \"0 0\" should not be printed. If [0,M] can not be covered by given line segments, your programm should print \"0\"(without quotes).</p>\n<p>Print a blank line between the outputs for two consecutive test cases.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2\n\n1\n-1 0\n-5 -3\n2 5\n0 0\n\n1\n-1 0\n0 1\n0 0",
+      "output": "0\n\n1\n0 1"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/100/10020.html",
+    "keyword": "greedy"
+  }
+}

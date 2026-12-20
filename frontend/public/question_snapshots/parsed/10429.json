@@ -1,0 +1,30 @@
+{
+  "pid": "10429",
+  "title": "10429:Contest Scoreboard",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10429&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Think the contest score boards are wrong? Here's your chance to come up with the right rankings.</p>\n<p><span class=\"Apple\">&#160;</span>Contestants are ranked first by the number of problems solved (the more the better), then by increasing amounts of penalty time. If two or more contestants are tied in both problems solved and penalty time, they are displayed in order of increasing team numbers.&#160;</p>\n<p>A problem is considered solved by a contestant if any of the submissions for that problem was judged correct. Penalty time is computed as the number of minutes it took for the first correct submission for a problem to be received plus 20 minutes for each incorrect submission received prior to the correct solution. Unsolved problems incur no time penaltie.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p><strong>The input begins with a single positive integer on a line by itself indicating the number of the cases following, each of them as described below. This line is followed by a blank line, and there is also a blank line between two consecutive inputs.</strong>&#160;</p>\n<p>Input consists of a snapshot of the judging queue, containing entries from some or all of contestants 1 through 100 solving problems 1 through 9. Each line of input will consist of three numbers and a letter in the format</p>\n<p><var>contestant</var><span class=\"Apple\">&#160;</span><var>problem</var><span class=\"Apple\">&#160;</span><var>time</var><span class=\"Apple\">&#160;</span><var>L</var></p>\n<p>where<span class=\"Apple\">&#160;</span><var>L</var><span class=\"Apple\">&#160;</span>can be<span class=\"Apple\">&#160;</span><samp>C</samp>,<span class=\"Apple\">&#160;</span><samp>I</samp>,<span class=\"Apple\">&#160;</span><samp>R</samp>,<span class=\"Apple\">&#160;</span><samp>U</samp><span class=\"Apple\">&#160;</span>or<span class=\"Apple\">&#160;</span><samp>E</samp>. These stand for Correct, Incorrect, clarification Request, Unjudged and Erroneous submission. The last three cases do not affect scoring.</p>\n<p>Lines of input are in the order in which submissions were received.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p><strong>For each test case, the output must follow the description below. The outputs of two consecutive cases will be separated by a blank line.</strong>&#160;</p>\n<p>Output will consist of a scoreboard sorted as previously described. Each line of output will contain a contestant number, the number of problems solved by the contestant and the time penalty accumulated by the contestant. Since not all of contestants 1-100 are actually participating, display only the contestants that have made a submission.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "1\n\n1 2 10 I\n3 1 11 C\n1 2 19 R\n1 2 21 C\n1 1 25 C",
+      "output": "1 2 66\n3 1 11"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/102/10258.html",
+    "keyword": "ad hoc"
+  }
+}

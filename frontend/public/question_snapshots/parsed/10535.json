@@ -1,0 +1,29 @@
+{
+  "pid": "10535",
+  "title": "10535:Prime Distance",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10535&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<h1>Prime Distance</h1>\n<p>The branch of mathematics called number theory is about properties of numbers. One of the areas that has captured the interest of number theoreticians for thousands of years is the question of primality. A prime number is a number that is has no proper factors (it is only evenly divisible by 1 and itself). The first prime numbers are 2,3,5,7 but they quickly become less frequent. One of the interesting questions is how dense they are in various ranges. Adjacent primes are two numbers that are both primes, but there are no other prime numbers between the adjacent primes. For example, 2,3 are the only adjacent primes that are also adjacent numbers.</p>\n<p>Your program is given 2 numbers: L and U (1InputEach line of input will contain two positive integers, L and U, with L &lt; U. The difference between L and U will not exceed 1,000,000.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each L and U, the output will either be the statement that there are no adjacent primes (because there are less than two primes between the two given numbers) or a line giving the two pairs of adjacent primes.</p>"
+    },
+    {
+      "heading": "Sample Input",
+      "html": "<pre>2 17\n14 17\n</pre>"
+    },
+    {
+      "heading": "Output for Sample Input",
+      "html": "<pre>2,3 are closest, 7,11 are most distant.\nThere are no adjacent primes.\n</pre>"
+    }
+  ],
+  "samples": [],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/101/10140.html",
+    "keyword": "number theory,sieve"
+  }
+}

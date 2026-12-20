@@ -1,0 +1,30 @@
+{
+  "pid": "22261",
+  "title": "22261:Sorting the alphanumeric list in comma separated value format",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=22261&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p align=\"JUSTIFY\">You are to sort a given list of alphanumeric input data specified in Comma Separated Values (CSV) format. Each field is separated by a comma. For example, a line in CSV contains fields, each separated with a comma as follows:</p>\n<p align=\"JUSTIFY\">Aaaa100, bbbb200 xx , ccc200,333000dd</p>\n\n<p align=\"JUSTIFY\">The field values are &#8220;Aaaa100&#8221;, &#8220;bbbb200 xx&#8221;, &#8220;ccc200&#8221;, and &#8220;333000dd&#8221;.</p>\n<p align=\"JUSTIFY\">Trailing and leading spaces are ignored for each value. Other spaces are significant.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p align=\"JUSTIFY\">TThe first line is the number of test cases (N, 0 &lt; N &lt;=100). Each test case is separated with an empty line. and contains several lines (M, 0&lt;M &lt;=1000), in comma separated values format. The values (with possible leading and trailing spaces) are in alpha-numeric format, with maximum length 128 (including all spaces). The maximum number of fields in a line is L (0&lt;L&lt;=20).</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p align=\"JUSTIFY\">Please sort the alphanumeric list according to the first field value at first, and then the subsequent fields, in ascending order. The leading and trailing spaces in the value must be ignored for sorting. However, the original input data preserving all spaces must be printed after sorting. If there is a tie, any order is fine. Each sorted list is separated with an empty line. Please follow the format of sample output.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "2\n100AAAA,   BBB100, CC100D, DD11\n100AAAA,   BBB100, CC100D\n100AAA, BBB100, CC10D,   CC102\nThis is a test,  other data, 0912\n\n200, 300, 200, 123\n200,300,  400,500\n100,400,900,1000",
+      "output": "100AAA, BBB100, CC10D,   CC102\n100AAAA,   BBB100, CC100D\n100AAAA,   BBB100, CC100D, DD11\nThis is a test,  other data, 0912\n\n100,400,900,1000\n200, 300, 200, 123\n200,300,  400,500"
+    }
+  ],
+  "metadata": {
+    "source": "",
+    "keyword": ""
+  }
+}

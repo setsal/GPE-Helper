@@ -1,0 +1,34 @@
+{
+  "pid": "23671",
+  "title": "23671:Camel trading",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=23671&cid=5",
+  "timeLimit": "1 sec",
+  "sections": [
+    {
+      "heading": "Background",
+      "html": "<p>Aroud 800 A.D., El Mamum, Calif of Baghdad was presented the formula 1+2*3*4+5, which had its origin in the financial accounts of a camel transaction. The formula lacked parenthesis and was ambiguous. So, he decided to ask savants to provide him with a method to find which interpretation is the most advantageous for him, depending on whether he is buying or selling the camels.</p>"
+    },
+    {
+      "heading": "Description",
+      "html": "<p>You are commissioned by El Mamum to write a program that determines the maximum and minimum possible interpretation of a parenthesis-less expression.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The input consists of an integer <strong>N</strong>, followed by <strong>N</strong> lines, each containing an expression. Each expression is composed of at most <strong>12</strong> numbers, each ranging between <strong>1</strong> and <strong>20</strong>, and separated by the sum and product operators <strong>+</strong> and <strong>*</strong>.</p>\n\n<h1><a name=\"SECTION00040000000000000000\" id=\"SECTION00040000000000000000\"></a>Output</h1>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each given expression, the output will echo a line with the corresponding maximal and minimal interpretations, following the format given in the sample output.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3\n1+2*3*4+5\n4*18+14+7*10\n3+11+4*1*13*12*8+3*3+8",
+      "output": "The maximum and minimum are 81 and 30.\nThe maximum and minimum are 1560 and 156.\nThe maximum and minimum are 339768 and 5023."
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/107/10700.html",
+    "keyword": ""
+  }
+}

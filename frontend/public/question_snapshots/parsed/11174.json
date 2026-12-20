@@ -1,0 +1,34 @@
+{
+  "pid": "11174",
+  "title": "11174:Homer Simpson",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=11174&cid=5",
+  "timeLimit": "3 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": ""
+    },
+    {
+      "heading": "Return of the Aztecs",
+      "html": "<table width=\"100%\">\n<tbody>\n<tr>\n<td width=\"20%\" align=\"left\"><img src=\"/question_snapshots/assets/957c444ccbfdece79e55869c644d1e26.jpg\" alt=\"\" /></td>\n<td>Homer Simpson, a very smart guy, likes eating Krusty-burgers. It takes Homer m minutes to eat a Krusty- burger. However, there&#8217;s a new type of burger in Apu&#8217;s Kwik-e-Mart. Homer likes those too. It takes him n minutes to eat one of these burgers. Given t minutes, you have to find out the maximum number of burgers Homer can eat without wasting any time. If he must waste time, he can have beer.</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>Input consists of several test cases. Each test case consists of three integers <strong>m, n, t (0 &lt; m,n,t &lt; 10000)</strong>. Input is terminated by EOF.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>For each test case, print in a single line the maximum number of burgers Homer can eat without having beer. If homer must have beer, then also print the time he gets for drinking, separated by a single space. It is preferable that Homer drinks as little beer as possible.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3 5 54\n3 5 55",
+      "output": "18\n17"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/104/10465.html",
+    "keyword": "DP"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "pid": "10621",
+  "title": "10621:Luggage",
+  "sourceUrl": "https://gpe3.acm-icpc.tw/domjudge2/pct/showproblem.php?probid=10621&cid=5",
+  "timeLimit": "30 sec",
+  "sections": [
+    {
+      "heading": "Description",
+      "html": "<p>Peter and his friends are on holiday, so they have decided to make a trip by car to know the north of Spain. They are seven people and they think that two cars are enough for their luggage.</p>\n<p>It&#8217;s time to leave&#8230; and a heap of suitcases are awaiting out of the cars. The drivers disagree about which suitcase must be put into each boot, because nobody wants one boot to carry more weight than the other one. Is it possible that the two boots load with the same weight? (Obviously without unpacking the suitcases!)</p>\n<p>Consider <em>m</em> sets of numbers representing suitcases weights, you must decide for each one, if it is possible to distribute the suitcases into the boots, and the two boots weigh the same.</p>"
+    },
+    {
+      "heading": "Input",
+      "html": "<p>The first line of the input contains an integer, <em>m</em>, indicating the number of test cases. For each test case, there is a line containing <em>n</em> integers (1 &#8804;&#160; <em>n&#160;&#8804;</em> 20) separated by single spaces. These integers are the weights of each suitcase. The total sum of the weights of all the suitcases is less or equal to 200 kilograms.</p>"
+    },
+    {
+      "heading": "Output",
+      "html": "<p>The output consists of <em>m</em> lines. The i-th line corresponds with the i-th set of suitcases weight and contains the string &#8220;YES&#8221; or &#8220;NO&#8221;, depending on the possibility that the two boots load with the same weight for the respective test case.</p>"
+    }
+  ],
+  "samples": [
+    {
+      "input": "3\n1 2 1 2 1\n2 3 4 1 2 5 10 50 3 50\n3 5 2 7 1 7 5 2 8 9 1 25 15 8 3 1 38 45 8 1",
+      "output": "NO\nYES\nYES"
+    }
+  ],
+  "metadata": {
+    "source": "http://uva.onlinejudge.org/external/106/10664.html",
+    "keyword": "DP,subset sum"
+  }
+}

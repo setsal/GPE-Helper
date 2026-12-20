@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  :root {
+    --color-primary: #1e40af;
+    --color-on-primary: #ffffff;
+    --color-secondary: #3b82f6;
+    --color-on-secondary: #ffffff;
+    --color-accent: #d97706;
+    --color-on-accent: #ffffff;
+    --color-background: #f8fafc;
+    --color-foreground: #0f172a;
+    --color-card: #ffffff;
+    --color-card-foreground: #0f172a;
+    --color-muted: #e9eef6;
+    --color-muted-foreground: #475569;
+    --color-border: #dbeafe;
+    --color-destructive: #dc2626;
+    --color-on-destructive: #ffffff;
+    --color-ring: #1e40af;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --color-primary: #3b82f6;
+    --color-on-primary: #ffffff;
+    --color-secondary: #60a5fa;
+    --color-on-secondary: #0f172a;
+    --color-accent: #f59e0b;
+    --color-on-accent: #0f172a;
+    --color-background: #0b1120;
+    --color-foreground: #f1f5f9;
+    --color-card: #111827;
+    --color-card-foreground: #f1f5f9;
+    --color-muted: #1e293b;
+    --color-muted-foreground: #94a3b8;
+    --color-border: #1e3a5f;
+    --color-destructive: #ef4444;
+    --color-on-destructive: #ffffff;
+    --color-ring: #60a5fa;
+  }
+
+  html {
+    font-family: "Fira Sans", "Noto Sans TC", system-ui, -apple-system, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-on-primary: var(--color-on-primary);
+  --color-secondary: var(--color-secondary);
+  --color-on-secondary: var(--color-on-secondary);
+  --color-accent: var(--color-accent);
+  --color-on-accent: var(--color-on-accent);
+  --color-background: var(--color-background);
+  --color-foreground: var(--color-foreground);
+  --color-card: var(--color-card);
+  --color-card-foreground: var(--color-card-foreground);
+  --color-muted: var(--color-muted);
+  --color-muted-foreground: var(--color-muted-foreground);
+  --color-border: var(--color-border);
+  --color-destructive: var(--color-destructive);
+  --color-on-destructive: var(--color-on-destructive);
+  --color-ring: var(--color-ring);
+}

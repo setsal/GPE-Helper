@@ -36,13 +36,20 @@ export default function App() {
       <BrowserRouter>
         <RouteTracker />
         <div className="flex min-h-screen flex-col bg-background text-foreground">
+          <a
+            href="#main-content"
+            className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-primary focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-on-primary focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-ring"
+          >
+            Skip to content
+          </a>
           <Navbar theme={theme} onToggleTheme={toggleTheme} />
-          <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6">
+          <main id="main-content" className="mx-auto w-full max-w-7xl flex-1 px-4 py-8 sm:px-6">
             <Routes>
               <Route
                 path="/"
                 element={
                   <HomePage
+                    problems={problems}
                     totalProblems={problems.length}
                     totalExams={Object.keys(exams).length}
                     favoriteCount={favorites.size}

@@ -46,6 +46,8 @@
     font-family: "Fira Sans", "Noto Sans TC", system-ui, -apple-system, sans-serif;
     background-color: var(--color-background);
     color: var(--color-foreground);
+    scroll-padding-top: 4.5rem;
+    scroll-behavior: smooth;
   }
 
   code,

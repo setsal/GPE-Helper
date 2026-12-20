@@ -127,6 +127,7 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
             aria-expanded={mobileOpen}
             aria-controls="mobile-nav-menu"
             aria-label={mobileOpen ? t.nav.closeMenuAria : t.nav.openMenuAria}
+            className="h-11 w-11"
           >
             {mobileOpen ? (
               <X className="h-5 w-5" aria-hidden="true" />
@@ -169,7 +170,7 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
               variant="outline"
               size="sm"
               onClick={onToggleTheme}
-              className="flex-1 min-h-[40px] justify-center"
+              className="flex-1 min-h-[44px] justify-center"
             >
               {theme === 'dark' ? (
                 <Sun className="h-4 w-4" aria-hidden="true" />
@@ -184,7 +185,7 @@ export function Navbar({ theme, onToggleTheme }: NavbarProps) {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileOpen(false)}
-              className="inline-flex min-h-[40px] flex-1 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-3 text-sm font-medium text-foreground transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-1.5 rounded-md border border-border bg-card px-3 text-sm font-medium text-foreground transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
             >
               <ExternalLink className="h-4 w-4" aria-hidden="true" />
               <span>GitHub</span>

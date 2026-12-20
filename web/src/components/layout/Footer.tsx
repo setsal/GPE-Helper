@@ -35,7 +35,7 @@ export function Footer() {
           variant="default"
           aria-label={t.footer.backToTop}
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="fixed right-6 bottom-6 z-40 rounded-full shadow-lg"
+          className="fixed right-5 bottom-5 z-40 h-11 w-11 rounded-full shadow-lg"
         >
           <ArrowUp className="h-4 w-4" aria-hidden="true" />
         </Button>

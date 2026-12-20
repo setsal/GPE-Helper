@@ -20,6 +20,12 @@
 - **我的最愛**：純前端透過瀏覽器 `localStorage`（`gpe-favorite`）儲存，相容舊版紀錄
 - **雙語與介面支援**：支援繁體中文 / 英文（i18n）、深淺色模式（Dark / Light Mode）與手機版響應式導覽
 
+## Demo
+
+![GPE Helper 新版介面操作示範](./frontend/public/demo-v2.webp)
+
+> 透過 `cd web && npm run demo:record` 以 Playwright 自動化錄製並輸出為 WebP。
+
 ## Project Structure
 
 - `web/` — **新版前端主專案**（Vite + React + TypeScript + Tailwind CSS + Cloudflare Workers Static Assets）

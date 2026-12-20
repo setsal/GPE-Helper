@@ -31,20 +31,27 @@ export const zhTW = {
     ctaExams: '查看考試一覽',
     statsAria: '資料統計摘要',
     statProblemsTitle: '收錄題目數',
-    statProblemsDesc: '收錄 2018–2021 年 GPE 歷屆題庫存檔與分類標籤',
+    statProblemsDesc: '收錄過往 GPE 歷屆題庫存檔與分類標籤',
     statExamsTitle: '歷史考試場次',
-    statExamsDesc: '收錄至 2021-05，依場次檢視題目與 OnSite 通過率',
+    statExamsDesc: '依場次檢視歷屆題目與 OnSite 通過率',
     statFavoritesTitle: '我的最愛題目',
     statFavoritesDesc: '儲存於瀏覽器 LocalStorage，純前端零帳號負擔',
-    contributeBanner: '由於作者畢業多年已無法存取資料，目前題庫收錄至 2021-05，歡迎 NYCU 在校同學協助補充最新考題',
+    contributeBanner: '由於作者畢業多年已無法存取校內資料，歡迎 NYCU 在校同學協助補充最新考題',
     contributeBannerCta: '前往貢獻指南',
+    topPicksTitle: '最常考的幾題',
+    topPicksMore: '查看完整題庫',
+    topPicksMeta: '出現 {count} 次 · {rate}%',
   },
   problems: {
     title: '題目一覽',
     subtitle: '點擊欄位標題即可排序，點擊題目名稱可開啟離線題目快照。共 {count} 題。',
     searchPlaceholder: '搜尋題號、名稱或分類…',
     searchAria: '搜尋題目',
+    clearSearchAria: '清除搜尋內容',
     onlyFavorites: '只看最愛',
+    filterRatingAria: '依推薦度篩選',
+    filterAllRatings: '全部推薦度',
+    resetFilters: '重設篩選',
     loadError: '資料載入失敗：{error}',
     loading: '載入題庫資料中…',
     empty: '沒有符合條件的題目',
@@ -66,6 +73,8 @@ export const zhTW = {
     loadError: '資料載入失敗：{error}',
     loading: '載入考試資料中…',
     problemCount: '{count} 題',
+    expandAll: '全部展開',
+    collapseAll: '全部收合',
     colProblem: '題目',
     colAcceptRate: 'AC 率',
     colOnsite: 'OnSite',
@@ -106,6 +115,8 @@ export const zhTW = {
     originalP3:
       '資料來源皆來自於學校的 gpe3.acm-icpc.tw，題目分類來自於 ZeroJudge。那時候許願保佑自己 GPE 能過⋯⋯後來真的過惹 🥳',
     originalP4: '如果覺得這個專案很有趣，或有小小幫助到你，歡迎到 GitHub 給我個 ⭐ 支持！',
+    originalScreenshotAlt: 'GPE Helper 2020–2021 年舊版網頁介面操作動圖',
+    originalScreenshotCaption: '懷舊一下：當年手錄的初代介面操作畫面（2020–2021）',
     revampTitle: '多年後的改版紀錄',
     revampP1:
       '距離最初寫這個網站已經過了好長一段時間。當時的介面與技術都漸漸變得老舊，因此趁著這次機會把整個網站翻新了一遍，也藉助 AI 的幫忙補強了一些新功能，讓整體使用起來更完整、順手。',
@@ -177,13 +188,20 @@ export interface TranslationSchema {
     statFavoritesDesc: string;
     contributeBanner: string;
     contributeBannerCta: string;
+    topPicksTitle: string;
+    topPicksMore: string;
+    topPicksMeta: string;
   };
   problems: {
     title: string;
     subtitle: string;
     searchPlaceholder: string;
     searchAria: string;
+    clearSearchAria: string;
     onlyFavorites: string;
+    filterRatingAria: string;
+    filterAllRatings: string;
+    resetFilters: string;
     loadError: string;
     loading: string;
     empty: string;
@@ -205,6 +223,8 @@ export interface TranslationSchema {
     loadError: string;
     loading: string;
     problemCount: string;
+    expandAll: string;
+    collapseAll: string;
     colProblem: string;
     colAcceptRate: string;
     colOnsite: string;
@@ -243,6 +263,8 @@ export interface TranslationSchema {
     originalP2: string;
     originalP3: string;
     originalP4: string;
+    originalScreenshotAlt: string;
+    originalScreenshotCaption: string;
     revampTitle: string;
     revampP1: string;
     revampP2: string;

@@ -1,5 +1,5 @@
 import { Check, Clock, Copy, ExternalLink, Loader2, X } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { formatMessage, useI18n } from '@/i18n/i18nContext';
@@ -28,7 +28,7 @@ function CopyButton({ text, label, copiedLabel }: { text: string; label: string;
   return (
     <Button variant="ghost" size="sm" onClick={handleCopy} className="h-7 gap-1 px-2 text-xs">
       {copied ? <Check className="h-3.5 w-3.5 text-emerald-500" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
-      <span>{copied ? copiedLabel : label}</span>
+      <span aria-live="polite">{copied ? copiedLabel : label}</span>
     </Button>
   );
 }
@@ -39,6 +39,7 @@ export function SnapshotModal({ problemId, problemName, onClose }: SnapshotModal
   const [fallbackHtml, setFallbackHtml] = useState<string>('');
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     if (!problemId) return;
@@ -85,11 +86,20 @@ export function SnapshotModal({ problemId, problemName, onClose }: SnapshotModal
 
   useEffect(() => {
     if (!problemId) return;
+    const prevOverflow = document.body.style.overflow;
+    const prevFocused = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    document.body.style.overflow = 'hidden';
+    closeButtonRef.current?.focus();
+
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
     window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    return () => {
+      window.removeEventListener('keydown', onKeyDown);
+      document.body.style.overflow = prevOverflow;
+      prevFocused?.focus();
+    };
   }, [problemId, onClose]);
 
   if (!problemId) return null;
@@ -135,7 +145,14 @@ export function SnapshotModal({ problemId, problemName, onClose }: SnapshotModal
               </div>
             )}
           </div>
-          <Button variant="ghost" size="icon" onClick={onClose} aria-label={t.snapshot.closeAria}>
+          <Button
+            ref={closeButtonRef}
+            variant="ghost"
+            size="icon"
+            onClick={onClose}
+            aria-label={t.snapshot.closeAria}
+            className="h-10 w-10 shrink-0"
+          >
             <X className="h-4 w-4" aria-hidden="true" />
           </Button>
         </div>

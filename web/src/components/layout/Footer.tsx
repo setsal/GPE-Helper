@@ -19,14 +19,6 @@ export function Footer() {
         <p>{t.footer.tagline}</p>
         <div className="flex items-center gap-4">
           <a
-            href="https://github.com/setsal/GPE-Helper"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-foreground transition-colors"
-          >
-            {t.footer.githubRepo}
-          </a>
-          <a
             href="https://github.com/setsal/GPE-Helper/blob/master/LICENSE"
             target="_blank"
             rel="noopener noreferrer"

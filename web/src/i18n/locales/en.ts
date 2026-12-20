@@ -122,7 +122,7 @@ export const en: TranslationSchema = {
     subtitle: 'Have recent GPE problems on hand? Feel free to help keep this archive fresh!',
     storyTitle: 'Why does the archive stop at 2021?',
     storyP1:
-      'Honestly, I graduated quite a while ago—back when NCTU had not yet merged into NYCU—so I no longer have campus network or judge access to gather newer GPE problems.',
+      'Honestly, I graduated quite a while ago—back, so I am no longer have campus network or judge access to gather newer GPE problems.',
     storyP2:
       'If you are a current student or happen to have recent exam data and stats, feel free to open a PR on GitHub! I will review and merge it when I can so this tool can keep helping future examinees.',
     whatTitle: 'What can you help add?',

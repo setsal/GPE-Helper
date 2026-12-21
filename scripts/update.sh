@@ -8,19 +8,19 @@ ACMICPCTW=$(curl --silent -X POST --data "login=guest&passwd=guest" --output /de
 echo "Get cookie" $ACMICPCTW
 
 # Crawler.py
-echo "[*] Execute cralwer.py"
-python scripts/crawler.py -c $ACMICPCTW -s 2018 -f web/public/exams.json
+echo "[*] Execute crawler.py"
+uv run --project scripts python scripts/crawler.py -c $ACMICPCTW -s 2018 -f web/public/exams.json
 
 # genProblems.py
 echo "[*] Execute genProblems.py"
-python scripts/genProblems.py --no-net -f web/public/exams.json -o web/public/problems.json
+uv run --project scripts python scripts/genProblems.py --no-net -f web/public/exams.json -o web/public/problems.json
 
 # getCategory.py
-echo "[*] Execute getCategory.py"
-python scripts/genCategory.py -ef web/public/exams.json -pf web/public/problems.json
+echo "[*] Execute genCategory.py"
+uv run --project scripts python scripts/genCategory.py -ef web/public/exams.json -pf web/public/problems.json
 
 echo "[*] Execute genQuestionSnapshot.py"
-python3 scripts/genQuestionSnapshot.py -f web/public/exams.json -o web/public/question_snapshots --frontend_assets_path /question_snapshots 
+uv run --project scripts python scripts/genQuestionSnapshot.py -f web/public/exams.json -o web/public/question_snapshots --frontend_assets_path /question_snapshots
 
 # Commit & push file
 echo -n "Push to gitub repo (y/n)? "  # make some check

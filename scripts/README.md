@@ -8,8 +8,12 @@
 
 ## Install dependencies
 
-```
-pip install -r requirements.txt
+本目錄使用 [uv](https://docs.astral.sh/uv/) 管理 Python 版本與依賴（`pyproject.toml` + `uv.lock`）。
+
+在 repo 根目錄直接透過 `uv run --project scripts` 執行即可自動建立虛擬環境並安裝依賴；或手動同步環境：
+
+```bash
+uv sync --directory scripts
 ```
 
 ### 使用順序
@@ -25,7 +29,7 @@ genTemplate 是選用
 - 產生所有考試內容之 json 檔案
 
   ```
-  ➜ python scripts/crawler.py --help
+  ➜ uv run --project scripts python scripts/crawler.py --help
   Usage: crawler.py [OPTIONS]
 
   Options:
@@ -44,7 +48,7 @@ genTemplate 是選用
 - 產生排序好唯一之所有題目 json 檔案 ( 需要所有考試的檔案 )
 
   ```
-  ➜ python scripts/genProblems.py --help
+  ➜ uv run --project scripts python scripts/genProblems.py --help
   Usage: genProblems.py [OPTIONS]
 
   Options:
@@ -61,7 +65,7 @@ genTemplate 是選用
 - 由於 GPE 官網沒有分類相關細則, 所以從 zero judge 抓分類, 注意, 他會修改原本的 exams.json & problems.json
 
   ```
-  ➜ python scripts/genCategory.py --help
+  ➜ uv run --project scripts python scripts/genCategory.py --help
   Usage: genCategory.py [OPTIONS]
 
   Options:
@@ -75,7 +79,7 @@ genTemplate 是選用
 - 快速產生檔案模板 - for 自我練習不用一直建立檔案..
 
   ```
-  ➜ python scripts/genTemplate.py --help
+  ➜ uv run --project scripts python scripts/genTemplate.py --help
   Usage: genTemplate.py [OPTIONS]
 
   Options:

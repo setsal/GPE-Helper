@@ -46,11 +46,21 @@ npm run lint
 npm run build
 ```
 
-若需要重新解析題目快照（將 `contents/*.json` 轉為結構化 `parsed/*.json`）：
+若需要重新解析題目快照（將 `contents/*.json` 轉為結構化 `parsed/*.json`，僅使用 Python 標準函式庫）：
 
 ```bash
 python scripts/parseSnapshots.py
 ```
+
+### Python Scripts (`scripts/`)
+
+爬蟲與資料產生腳本使用 [uv](https://docs.astral.sh/uv/) 管理依賴（見 `scripts/pyproject.toml`），可在 repo 根目錄透過 `uv run --project scripts` 直接執行：
+
+```bash
+uv run --project scripts python scripts/crawler.py --help
+```
+
+詳細使用說明請參考 [scripts/README.md](./scripts/README.md)。
 
 ## Contributing
 

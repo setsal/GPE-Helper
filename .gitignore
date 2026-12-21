@@ -29,3 +29,8 @@ yarn-error.log*
 # personal
 /.vscode
 test
+
+# python / uv
+.venv/
+__pycache__/
+*.py[cod]

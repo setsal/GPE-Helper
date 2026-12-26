@@ -13,7 +13,17 @@ import { ProblemsPage } from '@/pages/ProblemsPage';
 
 export default function App() {
   const { theme, toggleTheme } = useTheme();
-  const { problems, exams, favorites, toggleFavorite, loading, error } = useGpeData();
+  const {
+    problems,
+    exams,
+    favorites,
+    toggleFavorite,
+    solved,
+    toggleSolved,
+    clearSolved,
+    loading,
+    error,
+  } = useGpeData();
 
   return (
     <I18nProvider>
@@ -47,6 +57,9 @@ export default function App() {
                     problems={problems}
                     favorites={favorites}
                     onToggleFavorite={toggleFavorite}
+                    solved={solved}
+                    onToggleSolved={toggleSolved}
+                    onClearSolved={clearSolved}
                     loading={loading}
                     error={error}
                   />
@@ -59,6 +72,9 @@ export default function App() {
                     problems={problems}
                     favorites={favorites}
                     onToggleFavorite={toggleFavorite}
+                    solved={solved}
+                    onToggleSolved={toggleSolved}
+                    onClearSolved={clearSolved}
                     loading={loading}
                     error={error}
                   />

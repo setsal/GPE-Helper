@@ -142,27 +142,36 @@ async function runDemoFlow(page) {
   await smoothClick(page, page.getByRole('link', { name: '瀏覽題目一覽' }), 350, 900);
 
   // 2. Problems -> Filter by 3-star rating
-  await smoothClick(page, page.getByRole('button', { name: '推薦度 3 顆星' }), 350, 800);
+  await smoothClick(page, page.getByRole('button', { name: '推薦度 3 顆星' }), 350, 700);
 
-  // 3. Toggle favorite on the first 3-star problem
+  // 3. Mark first two 3-star problems as solved
   const firstRow = page.locator('table tbody tr').first();
-  const favBtn = firstRow.locator('button[aria-pressed]');
-  await smoothClick(page, favBtn, 350, 600);
+  const secondRow = page.locator('table tbody tr').nth(1);
+  await smoothClick(page, firstRow.locator('td').first().locator('button[role="checkbox"]'), 300, 500);
+  await smoothClick(page, secondRow.locator('td').first().locator('button[role="checkbox"]'), 300, 550);
 
-  // 4. Open Problem Snapshot modal
-  const problemLink = firstRow.locator('td').first().locator('button').first();
+  // 4. Filter by Solved status, then back to All status
+  await smoothClick(page, page.getByRole('button', { name: '已做過', exact: true }), 300, 700);
+  await smoothClick(page, page.getByRole('button', { name: '全部狀態', exact: true }), 300, 550);
+
+  // 5. Toggle favorite on the first 3-star problem
+  const favBtn = firstRow.locator('td').last().locator('button[aria-pressed]');
+  await smoothClick(page, favBtn, 300, 550);
+
+  // 6. Open Problem Snapshot modal (Problem column is now the 2nd td)
+  const problemLink = firstRow.locator('td').nth(1).locator('button').first();
   await smoothClick(page, problemLink, 350, 1000);
 
-  // 6. Copy Sample Input inside modal
+  // 7. Copy Sample Input inside modal
   const copyBtn = page.getByRole('dialog').getByRole('button', { name: '複製' }).first();
   if ((await copyBtn.count()) > 0) {
     await smoothClick(page, copyBtn, 350, 800);
   }
 
-  // 7. Close Snapshot modal
+  // 8. Close Snapshot modal
   await smoothClick(page, page.getByRole('button', { name: '關閉題目快照' }), 350, 600);
 
-  // 8. Navigate to Exams page
+  // 9. Navigate to Exams page
   const examsNav = page.getByRole('navigation', { name: 'Main navigation' }).getByRole('link', { name: '考試一覽' });
   await smoothClick(page, examsNav, 350, 900);
 
@@ -172,7 +181,7 @@ async function runDemoFlow(page) {
     await smoothClick(page, secondExam, 350, 800);
   }
 
-  // 9. Toggle Dark Mode
+  // 10. Toggle Dark Mode
   await smoothClick(page, page.getByRole('button', { name: '切換為深色模式' }), 350, 1200);
 }
 

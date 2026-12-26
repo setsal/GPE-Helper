@@ -2,10 +2,11 @@ import { useCallback, useEffect, useState } from 'react';
 import type { ExamMap, ProblemItem } from '@/types/gpe';
 
 const FAVORITE_KEY = 'gpe-favorite';
+const SOLVED_KEY = 'gpe-solved';
 
-function readFavoriteIds(): Set<string> {
+function readPidSet(storageKey: string): Set<string> {
   try {
-    const raw = localStorage.getItem(FAVORITE_KEY);
+    const raw = localStorage.getItem(storageKey);
     if (!raw) return new Set();
     const parsed: unknown = JSON.parse(raw);
     if (Array.isArray(parsed)) {
@@ -24,7 +25,8 @@ function readFavoriteIds(): Set<string> {
 export function useGpeData() {
   const [problems, setProblems] = useState<ProblemItem[]>([]);
   const [exams, setExams] = useState<ExamMap>({});
-  const [favorites, setFavorites] = useState<Set<string>>(readFavoriteIds);
+  const [favorites, setFavorites] = useState<Set<string>>(() => readPidSet(FAVORITE_KEY));
+  const [solved, setSolved] = useState<Set<string>>(() => readPidSet(SOLVED_KEY));
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
@@ -77,11 +79,32 @@ export function useGpeData() {
     });
   }, []);
 
+  const toggleSolved = useCallback((pid: string) => {
+    setSolved((prev) => {
+      const next = new Set(prev);
+      if (next.has(pid)) {
+        next.delete(pid);
+      } else {
+        next.add(pid);
+      }
+      localStorage.setItem(SOLVED_KEY, JSON.stringify([...next]));
+      return next;
+    });
+  }, []);
+
+  const clearSolved = useCallback(() => {
+    setSolved(new Set());
+    localStorage.removeItem(SOLVED_KEY);
+  }, []);
+
   return {
     problems,
     exams,
     favorites,
     toggleFavorite,
+    solved,
+    toggleSolved,
+    clearSolved,
     loading,
     error,
   };

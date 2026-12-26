@@ -6,6 +6,7 @@ import { Badge } from '@/components/ui/badge';
 import { buttonVariants } from '@/components/ui/button-variants';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { formatMessage, useI18n } from '@/i18n/i18nContext';
+import { translateTag } from '@/i18n/tags';
 import { cn } from '@/lib/utils';
 import type { ProblemItem } from '@/types/gpe';
 
@@ -18,7 +19,7 @@ interface HomePageProps {
 }
 
 export function HomePage({ problems, totalProblems, totalExams, favoriteCount, loading }: HomePageProps) {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const [selectedProblem, setSelectedProblem] = useState<{ pid: string; name: string } | null>(null);
 
   const topPicks = useMemo(() => {
@@ -231,7 +232,7 @@ export function HomePage({ problems, totalProblems, totalExams, favoriteCount, l
                       <div className="flex flex-wrap gap-1 overflow-hidden">
                         {item.category.slice(0, 2).map((cat) => (
                           <Badge key={cat} variant="secondary" className="px-2 py-0 text-[11px]">
-                            {cat}
+                            {translateTag(cat, locale)}
                           </Badge>
                         ))}
                       </div>

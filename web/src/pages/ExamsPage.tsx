@@ -4,6 +4,7 @@ import { SnapshotModal } from '@/components/SnapshotModal';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { formatMessage, useI18n } from '@/i18n/i18nContext';
+import { translateTag } from '@/i18n/tags';
 import type { ExamMap } from '@/types/gpe';
 
 interface ExamsPageProps {
@@ -13,7 +14,7 @@ interface ExamsPageProps {
 }
 
 export function ExamsPage({ exams, loading, error }: ExamsPageProps) {
-  const { t } = useI18n();
+  const { t, locale } = useI18n();
   const sortedExamEntries = useMemo(
     () => Object.entries(exams).sort(([a], [b]) => Number(b) - Number(a)),
     [exams],
@@ -146,7 +147,7 @@ export function ExamsPage({ exams, loading, error }: ExamsPageProps) {
                                 </button>
                                 {problem.category.map((cat) => (
                                   <Badge key={cat} variant="secondary">
-                                    {cat}
+                                    {translateTag(cat, locale)}
                                   </Badge>
                                 ))}
                               </div>

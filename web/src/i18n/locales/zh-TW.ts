@@ -49,12 +49,21 @@ export const zhTW = {
     searchAria: '搜尋題目',
     clearSearchAria: '清除搜尋內容',
     onlyFavorites: '只看最愛',
+    solvedProgress: '已完成 {solved}/{total} 題',
     filterRatingAria: '依推薦度篩選',
     filterAllRatings: '全部推薦度',
+    filterSolvedAria: '依完成狀態篩選',
+    filterSolvedAll: '全部狀態',
+    filterSolvedUnsolved: '未做過',
+    filterSolvedDone: '已做過',
+    clearSolved: '清除已做 ({count})',
+    confirmClearSolved: '確認清除？',
+    cancelClear: '取消',
     resetFilters: '重設篩選',
     loadError: '資料載入失敗：{error}',
     loading: '載入題庫資料中…',
     empty: '沒有符合條件的題目',
+    colSolved: '已做',
     colProblem: '題目',
     colRating: '推薦度',
     colAcceptRate: 'AC 率',
@@ -66,6 +75,9 @@ export const zhTW = {
     ratingAria: '推薦度 {rating} 顆星',
     addFavoriteAria: '加入最愛 {name}',
     removeFavoriteAria: '從最愛移除 {name}',
+    markSolvedAria: '標記「{name}」為已做過',
+    unmarkSolvedAria: '取消標記「{name}」為已做過',
+    filterTagAria: '依標籤「{tag}」篩選',
   },
   exams: {
     title: '考試一覽',
@@ -199,12 +211,21 @@ export interface TranslationSchema {
     searchAria: string;
     clearSearchAria: string;
     onlyFavorites: string;
+    solvedProgress: string;
     filterRatingAria: string;
     filterAllRatings: string;
+    filterSolvedAria: string;
+    filterSolvedAll: string;
+    filterSolvedUnsolved: string;
+    filterSolvedDone: string;
+    clearSolved: string;
+    confirmClearSolved: string;
+    cancelClear: string;
     resetFilters: string;
     loadError: string;
     loading: string;
     empty: string;
+    colSolved: string;
     colProblem: string;
     colRating: string;
     colAcceptRate: string;
@@ -216,6 +237,9 @@ export interface TranslationSchema {
     ratingAria: string;
     addFavoriteAria: string;
     removeFavoriteAria: string;
+    markSolvedAria: string;
+    unmarkSolvedAria: string;
+    filterTagAria: string;
   };
   exams: {
     title: string;

@@ -11,11 +11,15 @@
         "Appearance": 2,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "字串處理",
+            "樹",
+            "排序"
+        ]
     },
     {
         "pid": "10409",
-        "name": "10409: A mid-summer night\u00e2\u0080\u0099s dream",
+        "name": "10409: A mid-summer nightâs dream",
         "subs": 3810,
         "ACs": 718,
         "AcceptRate": 18.85,
@@ -25,7 +29,10 @@
         "Appearance": 2,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "排序",
+            "中位數"
+        ]
     },
     {
         "pid": "10414",
@@ -39,7 +46,10 @@
         "Appearance": 1,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "模擬",
+            "遞迴"
+        ]
     },
     {
         "pid": "10416",
@@ -54,7 +64,7 @@
         "rating": 3,
         "favorite": 0,
         "category": [
-            "\u6578\u5b78"
+            "數學"
         ]
     },
     {
@@ -69,7 +79,10 @@
         "Appearance": 2,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "數學",
+            "模擬"
+        ]
     },
     {
         "pid": "10418",
@@ -84,7 +97,7 @@
         "rating": 2,
         "favorite": 0,
         "category": [
-            "\u6a21\u64ec"
+            "模擬"
         ]
     },
     {
@@ -100,8 +113,8 @@
         "rating": 3,
         "favorite": 0,
         "category": [
-            "\u6700\u5927\u516c\u56e0\u6578",
-            "\u9032\u5236\u8f49\u63db"
+            "最大公因數",
+            "進制轉換"
         ]
     },
     {
@@ -116,7 +129,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "幾何",
+            "數學"
+        ]
     },
     {
         "pid": "10429",
@@ -146,7 +162,10 @@
         "Appearance": 1,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "模擬",
+            "二維陣列"
+        ]
     },
     {
         "pid": "10437",
@@ -160,7 +179,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "前綴和",
+            "字串處理"
+        ]
     },
     {
         "pid": "10456",
@@ -174,7 +196,10 @@
         "Appearance": 1,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "模擬",
+            "二維陣列"
+        ]
     },
     {
         "pid": "10465",
@@ -188,7 +213,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "數學",
+            "窮舉"
+        ]
     },
     {
         "pid": "10468",
@@ -202,7 +230,10 @@
         "Appearance": 1,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "窮舉",
+            "模擬"
+        ]
     },
     {
         "pid": "10471",
@@ -216,7 +247,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "迴文",
+            "模擬"
+        ]
     },
     {
         "pid": "10500",
@@ -232,7 +266,7 @@
         "favorite": 0,
         "category": [
             "DP",
-            "\u8cbb\u6c0f\u6578\u5217"
+            "費氏數列"
         ]
     },
     {
@@ -247,7 +281,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "卡特蘭數"
+        ]
     },
     {
         "pid": "10503",
@@ -261,7 +298,10 @@
         "Appearance": 5,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "遞迴",
+            "模擬"
+        ]
     },
     {
         "pid": "10505",
@@ -275,7 +315,10 @@
         "Appearance": 2,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "幾何",
+            "數學"
+        ]
     },
     {
         "pid": "10520",
@@ -289,7 +332,10 @@
         "Appearance": 3,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "排序",
+            "雜湊"
+        ]
     },
     {
         "pid": "10528",
@@ -303,7 +349,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "數論",
+            "數學"
+        ]
     },
     {
         "pid": "10531",
@@ -317,7 +366,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "字串處理",
+            "雜湊"
+        ]
     },
     {
         "pid": "10533",
@@ -331,7 +383,10 @@
         "Appearance": 1,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "數學",
+            "模擬"
+        ]
     },
     {
         "pid": "10535",
@@ -345,7 +400,10 @@
         "Appearance": 4,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "質數",
+            "篩法"
+        ]
     },
     {
         "pid": "10551",
@@ -359,7 +417,10 @@
         "Appearance": 5,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "模擬",
+            "座標轉換"
+        ]
     },
     {
         "pid": "10552",
@@ -373,7 +434,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "字串處理",
+            "模擬"
+        ]
     },
     {
         "pid": "10559",
@@ -387,7 +451,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "大數運算",
+            "數學"
+        ]
     },
     {
         "pid": "10567",
@@ -401,7 +468,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "字串處理",
+            "Greedy"
+        ]
     },
     {
         "pid": "10579",
@@ -415,7 +485,10 @@
         "Appearance": 2,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "字串處理",
+            "雜湊"
+        ]
     },
     {
         "pid": "10582",
@@ -430,8 +503,8 @@
         "rating": 2,
         "favorite": 0,
         "category": [
-            "\u641c\u5c0b",
-            "\u8cea\u56e0\u6578\u5206\u89e3"
+            "搜尋",
+            "質因數分解"
         ]
     },
     {
@@ -446,7 +519,10 @@
         "Appearance": 4,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "並查集",
+            "圖論"
+        ]
     },
     {
         "pid": "10601",
@@ -460,7 +536,10 @@
         "Appearance": 2,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "BFS"
+        ]
     },
     {
         "pid": "10602",
@@ -491,7 +570,10 @@
         "Appearance": 3,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "區間問題"
+        ]
     },
     {
         "pid": "10604",
@@ -505,7 +587,10 @@
         "Appearance": 2,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "幾何",
+            "二分搜"
+        ]
     },
     {
         "pid": "10605",
@@ -521,7 +606,7 @@
         "favorite": 0,
         "category": [
             "DP",
-            "\u8cea\u56e0\u6578\u5206\u89e3"
+            "質因數分解"
         ]
     },
     {
@@ -554,7 +639,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "約瑟夫問題",
+            "質數"
+        ]
     },
     {
         "pid": "10608",
@@ -568,7 +656,10 @@
         "Appearance": 4,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "Greedy",
+            "區間問題"
+        ]
     },
     {
         "pid": "10610",
@@ -582,7 +673,10 @@
         "Appearance": 4,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "DFS"
+        ]
     },
     {
         "pid": "10613",
@@ -596,7 +690,10 @@
         "Appearance": 2,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "子集和問題"
+        ]
     },
     {
         "pid": "10615",
@@ -610,7 +707,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "數論"
+        ]
     },
     {
         "pid": "10621",
@@ -626,7 +726,7 @@
         "favorite": 0,
         "category": [
             "DP",
-            "\u5b50\u96c6\u548c\u554f\u984c"
+            "子集和問題"
         ]
     },
     {
@@ -641,7 +741,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "二維陣列"
+        ]
     },
     {
         "pid": "10636",
@@ -655,7 +758,10 @@
         "Appearance": 2,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "二分圖匹配"
+        ]
     },
     {
         "pid": "10637",
@@ -669,7 +775,9 @@
         "Appearance": 3,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP"
+        ]
     },
     {
         "pid": "10642",
@@ -684,8 +792,8 @@
         "rating": 1,
         "favorite": 0,
         "category": [
-            "\u6578\u8ad6",
-            "\u8f3e\u8f49\u76f8\u9664\u6cd5"
+            "數論",
+            "輾轉相除法"
         ]
     },
     {
@@ -700,7 +808,10 @@
         "Appearance": 3,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "最短路徑"
+        ]
     },
     {
         "pid": "10645",
@@ -715,8 +826,8 @@
         "rating": 1,
         "favorite": 0,
         "category": [
-            "\u6578\u8ad6",
-            "\u8f3e\u8f49\u76f8\u9664\u6cd5"
+            "數論",
+            "輾轉相除法"
         ]
     },
     {
@@ -731,7 +842,11 @@
         "Appearance": 6,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "排序",
+            "窮舉",
+            "雜湊"
+        ]
     },
     {
         "pid": "10658",
@@ -745,7 +860,11 @@
         "Appearance": 3,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "LIS",
+            "排序"
+        ]
     },
     {
         "pid": "10675",
@@ -759,7 +878,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "數學",
+            "DP"
+        ]
     },
     {
         "pid": "10679",
@@ -773,7 +895,10 @@
         "Appearance": 3,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "數論",
+            "歐拉函數"
+        ]
     },
     {
         "pid": "10732",
@@ -787,7 +912,10 @@
         "Appearance": 2,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "數學"
+        ]
     },
     {
         "pid": "10741",
@@ -801,7 +929,10 @@
         "Appearance": 2,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "Greedy",
+            "圖論"
+        ]
     },
     {
         "pid": "10766",
@@ -815,7 +946,10 @@
         "Appearance": 1,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "狀態壓縮"
+        ]
     },
     {
         "pid": "10906",
@@ -829,7 +963,10 @@
         "Appearance": 1,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "最大流"
+        ]
     },
     {
         "pid": "11006",
@@ -843,7 +980,11 @@
         "Appearance": 3,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "DFS",
+            "BFS"
+        ]
     },
     {
         "pid": "11017",
@@ -875,7 +1016,7 @@
         "rating": 3,
         "favorite": 0,
         "category": [
-            "\u6a21\u64ec"
+            "模擬"
         ]
     },
     {
@@ -891,8 +1032,8 @@
         "rating": 2,
         "favorite": 0,
         "category": [
-            "\u5340\u9593\u554f\u984c",
-            "\u8cea\u6578"
+            "區間問題",
+            "質數"
         ]
     },
     {
@@ -907,7 +1048,10 @@
         "Appearance": 3,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "Greedy",
+            "排序"
+        ]
     },
     {
         "pid": "11067",
@@ -921,7 +1065,10 @@
         "Appearance": 1,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "模擬",
+            "數學"
+        ]
     },
     {
         "pid": "11130",
@@ -935,7 +1082,10 @@
         "Appearance": 1,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "大數運算"
+        ]
     },
     {
         "pid": "11174",
@@ -950,7 +1100,8 @@
         "rating": 2,
         "favorite": 0,
         "category": [
-            "DP\u3001Greedy"
+            "DP",
+            "Greedy"
         ]
     },
     {
@@ -965,7 +1116,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "LIS"
+        ]
     },
     {
         "pid": "11184",
@@ -979,7 +1133,10 @@
         "Appearance": 2,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "數論",
+            "大數運算"
+        ]
     },
     {
         "pid": "11192",
@@ -993,7 +1150,9 @@
         "Appearance": 3,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP"
+        ]
     },
     {
         "pid": "11266",
@@ -1007,7 +1166,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "模擬",
+            "雜湊"
+        ]
     },
     {
         "pid": "2008-06",
@@ -1021,7 +1183,10 @@
         "Appearance": 2,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "遞迴",
+            "字串處理"
+        ]
     },
     {
         "pid": "2008-19",
@@ -1035,7 +1200,11 @@
         "Appearance": 4,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DFS",
+            "遞迴",
+            "子集和問題"
+        ]
     },
     {
         "pid": "2008-28",
@@ -1066,7 +1235,10 @@
         "Appearance": 4,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "堆疊",
+            "遞迴"
+        ]
     },
     {
         "pid": "2009-02",
@@ -1080,7 +1252,10 @@
         "Appearance": 3,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "排序",
+            "區間問題"
+        ]
     },
     {
         "pid": "2009-17",
@@ -1094,7 +1269,10 @@
         "Appearance": 2,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "樹",
+            "遞迴"
+        ]
     },
     {
         "pid": "2009-24",
@@ -1108,7 +1286,10 @@
         "Appearance": 8,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "幾何",
+            "數學"
+        ]
     },
     {
         "pid": "2015-01",
@@ -1122,7 +1303,10 @@
         "Appearance": 1,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "排序",
+            "雜湊"
+        ]
     },
     {
         "pid": "2015-02",
@@ -1137,7 +1321,7 @@
         "rating": 1,
         "favorite": 0,
         "category": [
-            "\u8cbb\u6c0f\u6578\u5217"
+            "費氏數列"
         ]
     },
     {
@@ -1152,7 +1336,10 @@
         "Appearance": 5,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DFS",
+            "遞迴"
+        ]
     },
     {
         "pid": "2015-04",
@@ -1167,9 +1354,9 @@
         "rating": 0,
         "favorite": 0,
         "category": [
-            "\u5b57\u4e32",
-            "\u6392\u5217",
-            "\u905e\u8ff4"
+            "字串",
+            "排列",
+            "遞迴"
         ]
     },
     {
@@ -1184,7 +1371,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "二維陣列"
+        ]
     },
     {
         "pid": "2015-08",
@@ -1198,7 +1388,10 @@
         "Appearance": 3,
         "rating": 1,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "費氏數列"
+        ]
     },
     {
         "pid": "2015-09",
@@ -1229,7 +1422,10 @@
         "Appearance": 6,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "約瑟夫問題",
+            "模擬"
+        ]
     },
     {
         "pid": "21964",
@@ -1243,7 +1439,10 @@
         "Appearance": 2,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "二分搜",
+            "Greedy"
+        ]
     },
     {
         "pid": "22151",
@@ -1257,7 +1456,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "數論",
+            "快速冪"
+        ]
     },
     {
         "pid": "22161",
@@ -1272,8 +1474,8 @@
         "rating": 1,
         "favorite": 0,
         "category": [
-            "\u6578\u8ad6",
-            "\u8f3e\u8f49\u76f8\u9664\u6cd5"
+            "數論",
+            "輾轉相除法"
         ]
     },
     {
@@ -1288,7 +1490,10 @@
         "Appearance": 4,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "BFS"
+        ]
     },
     {
         "pid": "22181",
@@ -1303,7 +1508,7 @@
         "rating": 3,
         "favorite": 0,
         "category": [
-            "\u627e\u96f6\u554f\u984c"
+            "找零問題"
         ]
     },
     {
@@ -1318,7 +1523,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "數學",
+            "窮舉"
+        ]
     },
     {
         "pid": "22821",
@@ -1332,7 +1540,11 @@
         "Appearance": 3,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "DFS",
+            "BFS"
+        ]
     },
     {
         "pid": "23551",
@@ -1346,7 +1558,10 @@
         "Appearance": 3,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "模擬",
+            "二維陣列"
+        ]
     },
     {
         "pid": "23571",
@@ -1361,8 +1576,8 @@
         "rating": 2,
         "favorite": 0,
         "category": [
-            "\u8cea\u56e0\u6578\u5206\u89e3",
-            "\u8cea\u6578"
+            "質因數分解",
+            "質數"
         ]
     },
     {
@@ -1377,7 +1592,9 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "字串處理"
+        ]
     },
     {
         "pid": "23651",
@@ -1391,7 +1608,10 @@
         "Appearance": 1,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "DP",
+            "最大子陣列"
+        ]
     },
     {
         "pid": "23661",
@@ -1405,7 +1625,10 @@
         "Appearance": 3,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "Greedy",
+            "位元運算"
+        ]
     },
     {
         "pid": "23671",
@@ -1419,7 +1642,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "Greedy",
+            "字串處理"
+        ]
     },
     {
         "pid": "23681",
@@ -1434,7 +1660,7 @@
         "rating": 3,
         "favorite": 0,
         "category": [
-            "\u80cc\u5305"
+            "背包"
         ]
     },
     {
@@ -1449,7 +1675,10 @@
         "Appearance": 2,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "拓撲排序"
+        ]
     },
     {
         "pid": "23781",
@@ -1466,8 +1695,8 @@
         "category": [
             "DP",
             "Greedy",
-            "\u627e\u96f6\u554f\u984c",
-            "\u6709\u9650\u80cc\u5305"
+            "找零問題",
+            "有限背包"
         ]
     },
     {
@@ -1482,7 +1711,10 @@
         "Appearance": 2,
         "rating": 3,
         "favorite": 0,
-        "category": []
+        "category": [
+            "質數",
+            "雙指標"
+        ]
     },
     {
         "pid": "24681",
@@ -1512,7 +1744,10 @@
         "Appearance": 4,
         "rating": 2,
         "favorite": 0,
-        "category": []
+        "category": [
+            "樹",
+            "DFS"
+        ]
     },
     {
         "pid": "24911",
@@ -1527,7 +1762,7 @@
         "rating": 3,
         "favorite": 0,
         "category": [
-            "\u6a21\u64ec"
+            "模擬"
         ]
     },
     {
@@ -1543,8 +1778,8 @@
         "rating": 2,
         "favorite": 0,
         "category": [
-            "\u5b57\u4e32\u8655\u7406",
-            "\u8ff4\u6587"
+            "字串處理",
+            "迴文"
         ]
     },
     {
@@ -1560,7 +1795,7 @@
         "rating": 3,
         "favorite": 0,
         "category": [
-            "\u5b57\u4e32\u8655\u7406"
+            "字串處理"
         ]
     },
     {
@@ -1575,6 +1810,10 @@
         "Appearance": 2,
         "rating": 0,
         "favorite": 0,
-        "category": []
+        "category": [
+            "圖論",
+            "BFS",
+            "DFS"
+        ]
     }
 ]

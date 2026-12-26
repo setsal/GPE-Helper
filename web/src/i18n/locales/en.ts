@@ -38,7 +38,7 @@ export const en: TranslationSchema = {
     statExamsDesc: 'Browse historical exam sessions & OnSite pass rates',
     statFavoritesTitle: 'Saved Favorites',
     statFavoritesDesc: 'Stored locally in your browser via LocalStorage',
-    contributeBanner: 'Since I graduated years ago and no longer have campus access, NYCU students are welcome to help add recent exams!',
+    contributeBanner: 'Since I graduated years ago and no longer have campus access, NYCU students are welcome to help add recent problems or past exam sessions.',
     contributeBannerCta: 'How to Contribute',
     topPicksTitle: 'Most-Tested Classics',
     topPicksMore: 'Browse all problems',

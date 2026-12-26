@@ -36,7 +36,7 @@ export const zhTW = {
     statExamsDesc: '依場次檢視歷屆題目與 OnSite 通過率',
     statFavoritesTitle: '我的最愛題目',
     statFavoritesDesc: '儲存於瀏覽器 LocalStorage，純前端零帳號負擔',
-    contributeBanner: '由於作者畢業多年已無法存取校內資料，歡迎 NYCU 在校同學協助補充最新考題',
+    contributeBanner: '由於作者畢業多年已無法存取校內資料，歡迎 NYCU 在校同學協助補充最新考題或歷屆考試場次資料',
     contributeBannerCta: '前往貢獻指南',
     topPicksTitle: '最常考的幾題',
     topPicksMore: '查看完整題庫',
